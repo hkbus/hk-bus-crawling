@@ -67110,11 +67110,12 @@
                 "zh": "\u555f\u5fb7\u90f5\u8f2a\u78bc\u982d"
             },
             "route": "22R",
-            "seq": 2,
+            "seq": 3,
             "serviceType": 1,
             "stops": {
                 "ctb": [
                     "003519",
+                    "003708",
                     "003587"
                 ]
             }
@@ -173894,14 +173895,14 @@
                         "1200"
                     ],
                     "1420": [
-                        "1850",
+                        "1650",
                         "1800"
                     ],
-                    "1850": [
-                        "1945",
+                    "1650": [
+                        "1745",
                         "1500"
                     ],
-                    "1945": [
+                    "1745": [
                         "2315",
                         "1800"
                     ]
@@ -173964,14 +173965,14 @@
                         "1200"
                     ],
                     "1420": [
-                        "1820",
+                        "1650",
                         "1800"
                     ],
-                    "1820": [
-                        "1950",
+                    "1650": [
+                        "1820",
                         "1200"
                     ],
-                    "1950": [
+                    "1820": [
                         "2320",
                         "1800"
                     ]
@@ -370994,6 +370995,107 @@
                     "073EAEA8EDD7265C",
                     "2A8231CC433F6B22",
                     "32477B342BF2DC22"
+                ]
+            }
+        },
+        "E32A+2+Tung Chung Pier+KWAI FONG (SOUTH)": {
+            "bound": {
+                "kmb": "I"
+            },
+            "co": [
+                "kmb"
+            ],
+            "dest": {
+                "en": "KWAI FONG (SOUTH)",
+                "zh": "\u8475\u82b3(\u5357)"
+            },
+            "fares": null,
+            "faresHoliday": null,
+            "freq": null,
+            "gtfsId": null,
+            "jt": null,
+            "nlbId": null,
+            "orig": {
+                "en": "Tung Chung Pier",
+                "zh": "\u6771\u6d8c\u78bc\u982d"
+            },
+            "route": "E32A",
+            "seq": 23,
+            "serviceType": "2",
+            "stops": {
+                "kmb": [
+                    "E435992628015D22",
+                    "24078B675A7FE3B3",
+                    "DBB8E01BBE8C66ED",
+                    "7DF092F3A5418694",
+                    "364754E2273129B7",
+                    "CC57C2DF592993CB",
+                    "E6AD97BD84D3C0BC",
+                    "92E674C6961B07CA",
+                    "D153D63F650C1D36",
+                    "D62C524F32F472E6",
+                    "0E987A8094AF742E",
+                    "901B696E0E8D9C3F",
+                    "230B03C34F2022D4",
+                    "29713FE36122A646",
+                    "F8D8D0AED9889278",
+                    "4F936D92E963B126",
+                    "101E821CA2F6D853",
+                    "CD9E21CA712C9F96",
+                    "569C5AADDD0F3A28",
+                    "A56DA623B00B162E",
+                    "073EAEA8EDD7265C",
+                    "2A8231CC433F6B22",
+                    "32477B342BF2DC22"
+                ]
+            }
+        },
+        "E32A+4+KWAI FONG (SOUTH)+Tung Chung Pier": {
+            "bound": {
+                "kmb": "O"
+            },
+            "co": [
+                "kmb"
+            ],
+            "dest": {
+                "en": "Tung Chung Pier",
+                "zh": "\u6771\u6d8c\u78bc\u982d"
+            },
+            "fares": null,
+            "faresHoliday": null,
+            "freq": null,
+            "gtfsId": null,
+            "jt": null,
+            "nlbId": null,
+            "orig": {
+                "en": "KWAI FONG (SOUTH)",
+                "zh": "\u8475\u82b3(\u5357)"
+            },
+            "route": "E32A",
+            "seq": 20,
+            "serviceType": "4",
+            "stops": {
+                "kmb": [
+                    "32477B342BF2DC22",
+                    "C9BF57C6B2F9BB92",
+                    "4432CAFB004FF754",
+                    "C0E90AAAA204D927",
+                    "AF837BAF1DA794EF",
+                    "395175EBEEC636B7",
+                    "190BE384606CC1B5",
+                    "51A9098F06B6C1DB",
+                    "2E1126EB3A7EDB00",
+                    "711AE4AC67F88999",
+                    "C7217641124605E5",
+                    "0EB1DDFEBF0D09E0",
+                    "DBC287AE0C58AEC0",
+                    "7F8BF075DDF6231A",
+                    "2AA862C9E7E497EE",
+                    "D7AAC19538A45549",
+                    "22A8C801A98F9B7D",
+                    "DBA1D592108DBA72",
+                    "B1790A47B8FFEF37",
+                    "E435992628015D22"
                 ]
             }
         },

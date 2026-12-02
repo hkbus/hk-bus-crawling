@@ -226986,7 +226986,7 @@
                 ]
             }
         },
-        "65X+2+Wong Nai Tau+City One Station (Circular)": {
+        "65X+2+Shek Mun Station+Wong Nai Tau (Circular)": {
             "bound": {
                 "gmb": "O"
             },
@@ -226994,8 +226994,8 @@
                 "gmb"
             ],
             "dest": {
-                "en": "City One Station (Circular)",
-                "zh": "\u7b2c\u4e00\u57ce\u7ad9 (\u5faa\u74b0\u7dda)"
+                "en": "Wong Nai Tau (Circular)",
+                "zh": "\u9ec3\u6ce5\u982d (\u5faa\u74b0\u7dda)"
             },
             "fares": [
                 "4.8",
@@ -227020,8 +227020,8 @@
             "jt": null,
             "nlbId": null,
             "orig": {
-                "en": "Wong Nai Tau",
-                "zh": "\u9ec3\u6ce5\u982d"
+                "en": "Shek Mun Station",
+                "zh": "\u77f3\u9580\u7ad9"
             },
             "route": "65X",
             "seq": 9,

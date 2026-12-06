@@ -112599,7 +112599,7 @@
                     "9179E2F718D0F436",
                     "EB0D8F8D1AF9DDDE",
                     "A67E402790581309",
-                    "91481C9100917BA7",
+                    "145AA374D8CB7123",
                     "54275D88AD8679D4",
                     "1BA4DE8405BB97BB",
                     "0D56ED01EED431BC",
@@ -117379,7 +117379,7 @@
                 ]
             }
         },
-        "290E+1+T.K.O. INDUSTRIAL EST. BUS TERMINUS+TSUEN WAN WEST STATION BUS TERMINUS(Alighting)": {
+        "290E+1+TSEUNG KWAN O INDUSTRIAL ESTATE+TSUEN WAN WEST STATION": {
             "bound": {
                 "kmb": "O"
             },
@@ -117387,8 +117387,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "TSUEN WAN WEST STATION BUS TERMINUS(Alighting)",
-                "zh": "\u8343\u7063\u897f\u7ad9\u5df4\u58eb\u7e3d\u7ad9(\u843d\u5ba2\u7ad9)"
+                "en": "TSUEN WAN WEST STATION",
+                "zh": "\u8343\u7063\u897f\u7ad9"
             },
             "fares": [
                 "12.1",
@@ -117426,8 +117426,8 @@
             "jt": "90",
             "nlbId": null,
             "orig": {
-                "en": "T.K.O. INDUSTRIAL EST. BUS TERMINUS",
-                "zh": "\u5c07\u8ecd\u6fb3\u5de5\u696d\u90a8\u5df4\u58eb\u7e3d\u7ad9"
+                "en": "TSEUNG KWAN O INDUSTRIAL ESTATE",
+                "zh": "\u5c07\u8ecd\u6fb3\u5de5\u696d\u90a8"
             },
             "route": "290E",
             "seq": 22,
@@ -117459,7 +117459,7 @@
                 ]
             }
         },
-        "290E+1+TSUEN WAN WEST STATION BUS TERMINUS+T.K.O. INDUSTRIAL EST. BUS TERMINUS": {
+        "290E+1+TSUEN WAN WEST STATION+TSEUNG KWAN O INDUSTRIAL ESTATE": {
             "bound": {
                 "kmb": "I"
             },
@@ -117467,8 +117467,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "T.K.O. INDUSTRIAL EST. BUS TERMINUS",
-                "zh": "\u5c07\u8ecd\u6fb3\u5de5\u696d\u90a8\u5df4\u58eb\u7e3d\u7ad9"
+                "en": "TSEUNG KWAN O INDUSTRIAL ESTATE",
+                "zh": "\u5c07\u8ecd\u6fb3\u5de5\u696d\u90a8"
             },
             "fares": [
                 "12.1",
@@ -117506,8 +117506,8 @@
             "jt": "90",
             "nlbId": null,
             "orig": {
-                "en": "TSUEN WAN WEST STATION BUS TERMINUS",
-                "zh": "\u8343\u7063\u897f\u7ad9\u5df4\u58eb\u7e3d\u7ad9"
+                "en": "TSUEN WAN WEST STATION",
+                "zh": "\u8343\u7063\u897f\u7ad9"
             },
             "route": "290E",
             "seq": 23,
@@ -408638,6 +408638,70 @@
                 ]
             }
         },
+        "N368+2+CENTRAL (MACAU FERRY)+YUEN LONG (WEST)": {
+            "bound": {
+                "kmb": "I"
+            },
+            "co": [
+                "kmb"
+            ],
+            "dest": {
+                "en": "YUEN LONG (WEST)",
+                "zh": "\u5143\u6717(\u897f)"
+            },
+            "fares": null,
+            "faresHoliday": null,
+            "freq": null,
+            "gtfsId": null,
+            "jt": null,
+            "nlbId": null,
+            "orig": {
+                "en": "CENTRAL (MACAU FERRY)",
+                "zh": "\u4e2d\u74b0(\u6e2f\u6fb3\u78bc\u982d)"
+            },
+            "route": "N368",
+            "seq": 35,
+            "serviceType": "2",
+            "stops": {
+                "kmb": [
+                    "28B264A688848238",
+                    "25D811895B82ABCA",
+                    "5FEC91F62EE33DA1",
+                    "4328371AE3AD16B9",
+                    "46CB01C7F12428A3",
+                    "D5FEF340EE98A7E8",
+                    "3FCC00D1D01ACD28",
+                    "AD1B202B678A3B56",
+                    "C88DEC0AF0D1102B",
+                    "4C333C4D4E80902B",
+                    "F1A22B170518051B",
+                    "3DB9E473F29FCDEE",
+                    "17B98BD1165A7B92",
+                    "42E86F97FAC8F719",
+                    "F948129B464BB963",
+                    "79AFB35F9DBD485A",
+                    "893BBB901005C3E6",
+                    "B046BFB6CCD3E7CE",
+                    "FC46B100B69573B7",
+                    "4A1CFF0BEA83DE78",
+                    "221A18C37331E6FD",
+                    "7ADC6D521E6BECE6",
+                    "6E764374E3F36BBB",
+                    "0CC9C5E5DBB3FF89",
+                    "643D73028E9E8490",
+                    "52241C2AEB38627B",
+                    "BFCFEBF6F5C35402",
+                    "F8B3A5C8D0D3CED7",
+                    "3D5F826FD00C0529",
+                    "876CF2E8C375F78B",
+                    "6386333EDAC64C96",
+                    "6A4B371546D489BF",
+                    "AC935792C88AF135",
+                    "43E5D3A445382F82",
+                    "41D1C16D44F410F1"
+                ]
+            }
+        },
         "N37+3+Ying Tung Estate+Tung Chung Station Bus Terminus (Circular)": {
             "bound": {
                 "nlb": "O"
@@ -416964,6 +417028,7 @@
                 "8.9",
                 "8.9",
                 "8.9",
+                "8.9",
                 "8.9"
             ],
             "faresHoliday": null,
@@ -416983,7 +417048,7 @@
                 "zh": "\u6e2f\u73e0\u6fb3\u5927\u6a4b\u9999\u6e2f\u53e3\u5cb8"
             },
             "route": "NA40",
-            "seq": 25,
+            "seq": 26,
             "serviceType": "1",
             "stops": {
                 "kmb": [
@@ -416994,6 +417059,7 @@
                     "04EA3349BDD260C8",
                     "452DC333DCAD8464",
                     "95974C5D780AB509",
+                    "145AA374D8CB7123",
                     "582EA09A77D20CC3",
                     "04543155BFC77A1B",
                     "6F03E19C5E800893",
@@ -424599,7 +424665,7 @@
             "serviceType": "1",
             "stops": {
                 "kmb": [
-                    "9C9F817064169CE7",
+                    "F32C8A98A5D64A72",
                     "4B5144408E60BF11",
                     "B651E2A39CD4CC05",
                     "F734736F35F459DC",
@@ -424660,7 +424726,7 @@
             "serviceType": "1",
             "stops": {
                 "kmb": [
-                    "9C9F817064169CE7",
+                    "F32C8A98A5D64A72",
                     "80818BFC3FE76A5B",
                     "2BDF4BB3B2E038A2",
                     "D9B82EE66AFF2975",
@@ -425344,7 +425410,7 @@
             "serviceType": "1",
             "stops": {
                 "kmb": [
-                    "9C9F817064169CE7",
+                    "F32C8A98A5D64A72",
                     "8C8191357A7B2C2F",
                     "156FFE36D7D42EFE",
                     "65F5585B72A99D7F",
@@ -770806,24 +770872,6 @@
             [
                 "kmb",
                 "9217F5E1950F12BF"
-            ]
-        ],
-        "F32C8A98A5D64A72": [
-            [
-                "ctb",
-                "003816"
-            ],
-            [
-                "kmb",
-                "0F4828AE6FB7F2BD"
-            ],
-            [
-                "kmb",
-                "57EB54AE06E21275"
-            ],
-            [
-                "kmb",
-                "79C1BD3A3E91091D"
             ]
         ],
         "F3333DDE2FFE3AB4": [

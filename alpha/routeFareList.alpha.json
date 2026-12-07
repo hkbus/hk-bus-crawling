@@ -424639,7 +424639,7 @@
                 ]
             }
         },
-        "X33+1+AsiaWorld-Expo+HUNG FUK ESTATE, HUNG YUEN ROAD": {
+        "X33+1+SKYCITY+HUNG FUK ESTATE, HUNG YUEN ROAD": {
             "bound": {
                 "kmb": "O"
             },
@@ -424657,8 +424657,8 @@
             "jt": null,
             "nlbId": null,
             "orig": {
-                "en": "AsiaWorld-Expo",
-                "zh": "\u6a5f\u5834\u535a\u89bd\u9928"
+                "en": "SKYCITY",
+                "zh": "\u822a\u5929\u57ce"
             },
             "route": "X33",
             "seq": 32,
@@ -424700,7 +424700,7 @@
                 ]
             }
         },
-        "X36+1+AsiaWorld-Expo+KAM SHEUNG ROAD STATION": {
+        "X36+1+SKYCITY+KAM SHEUNG ROAD STATION": {
             "bound": {
                 "kmb": "O"
             },
@@ -424718,8 +424718,8 @@
             "jt": null,
             "nlbId": null,
             "orig": {
-                "en": "AsiaWorld-Expo",
-                "zh": "\u6a5f\u5834\u535a\u89bd\u9928"
+                "en": "SKYCITY",
+                "zh": "\u822a\u5929\u57ce"
             },
             "route": "X36",
             "seq": 28,
@@ -425384,7 +425384,7 @@
                 ]
             }
         },
-        "X47+1+AsiaWorld-Expo+TAI PO (FU HENG)": {
+        "X47+1+SKYCITY+TAI PO (FU HENG)": {
             "bound": {
                 "kmb": "O"
             },
@@ -425402,8 +425402,8 @@
             "jt": null,
             "nlbId": null,
             "orig": {
-                "en": "AsiaWorld-Expo",
-                "zh": "\u6a5f\u5834\u535a\u89bd\u9928"
+                "en": "SKYCITY",
+                "zh": "\u822a\u5929\u57ce"
             },
             "route": "X47",
             "seq": 19,

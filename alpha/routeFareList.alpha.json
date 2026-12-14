@@ -91450,7 +91450,7 @@
                     "723EF8D7809D3ADB",
                     "AB0F79ED382081D0",
                     "3ECEF3B735084236",
-                    "447C1D79A10C83E2",
+                    "D127A33746CCDB16",
                     "6C1C752975B8A257",
                     "68D0BC0C7164F763",
                     "102CF3166EF7ABFF",
@@ -91515,7 +91515,7 @@
                     "723EF8D7809D3ADB",
                     "AB0F79ED382081D0",
                     "3ECEF3B735084236",
-                    "447C1D79A10C83E2",
+                    "D127A33746CCDB16",
                     "6C1C752975B8A257",
                     "68D0BC0C7164F763",
                     "102CF3166EF7ABFF",
@@ -94247,7 +94247,7 @@
                     "D2425B7147B58E1D",
                     "A4607B71730E8F46",
                     "3ECEF3B735084236",
-                    "447C1D79A10C83E2",
+                    "D127A33746CCDB16",
                     "6C1C752975B8A257",
                     "68D0BC0C7164F763",
                     "102CF3166EF7ABFF",
@@ -351246,7 +351246,7 @@
                 ]
             }
         },
-        "A30+1+AIRPORT (GROUND TRANSPORTATION CENTRE)+LEI MUK SHUE": {
+        "A30+1+AIRPORT and HZMB Control Point+LEI MUK SHUE": {
             "bound": {
                 "kmb": "I"
             },
@@ -351313,8 +351313,8 @@
             "jt": "66",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A30",
             "seq": 22,
@@ -351346,7 +351346,7 @@
                 ]
             }
         },
-        "A30+1+LEI MUK SHUE+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A30+1+LEI MUK SHUE+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -351354,8 +351354,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "19.8",
@@ -351444,7 +351444,7 @@
                 ]
             }
         },
-        "A30+2+AIRPORT (GROUND TRANSPORTATION CENTRE)+LEI MUK SHUE": {
+        "A30+2+AIRPORT and HZMB Control Point+LEI MUK SHUE": {
             "bound": {
                 "kmb": "I"
             },
@@ -351492,8 +351492,8 @@
             "jt": "72",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A30",
             "seq": 24,
@@ -351527,7 +351527,7 @@
                 ]
             }
         },
-        "A30+2+LEI MUK SHUE+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A30+2+LEI MUK SHUE+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -351535,8 +351535,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "19.8",
@@ -351606,7 +351606,7 @@
                 ]
             }
         },
-        "A31+1+AIRPORT (GROUND TRANSPORTATION CENTRE)+TSUEN WAN (NINA TOWER)": {
+        "A31+1+AIRPORT and HZMB Control Point+TSUEN WAN (NINA TOWER)": {
             "bound": {
                 "kmb": "I"
             },
@@ -351688,8 +351688,8 @@
             "jt": "78",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A31",
             "seq": 15,
@@ -351714,7 +351714,7 @@
                 ]
             }
         },
-        "A31+1+TSUEN WAN (NINA TOWER)+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A31+1+TSUEN WAN (NINA TOWER)+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -351722,8 +351722,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "19.8",
@@ -351806,7 +351806,7 @@
                 ]
             }
         },
-        "A31+2+AIRPORT (GROUND TRANSPORTATION CENTRE)+TSUEN WAN (NINA TOWER)": {
+        "A31+2+AIRPORT and HZMB Control Point+TSUEN WAN (NINA TOWER)": {
             "bound": {
                 "kmb": "I"
             },
@@ -351849,8 +351849,8 @@
             "jt": "84",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A31",
             "seq": 17,
@@ -351877,7 +351877,7 @@
                 ]
             }
         },
-        "A31+3+TSUEN WAN (NINA TOWER)+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A31+3+TSUEN WAN (NINA TOWER)+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -351885,8 +351885,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "19.8",
@@ -351952,7 +351952,7 @@
                 ]
             }
         },
-        "A32+1+AIRPORT (GROUND TRANSPORTATION CENTRE)+KWAI CHUNG ESTATE": {
+        "A32+1+AIRPORT and HZMB Control Point+KWAI CHUNG ESTATE": {
             "bound": {
                 "kmb": "I"
             },
@@ -352008,8 +352008,8 @@
             "jt": "69",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A32",
             "seq": 19,
@@ -352038,7 +352038,7 @@
                 ]
             }
         },
-        "A32+1+KWAI CHUNG ESTATE+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A32+1+KWAI CHUNG ESTATE+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -352046,8 +352046,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "19.8",
@@ -352131,7 +352131,7 @@
                 ]
             }
         },
-        "A32+2+AIRPORT (GROUND TRANSPORTATION CENTRE)+KWAI CHUNG ESTATE": {
+        "A32+2+AIRPORT and HZMB Control Point+KWAI CHUNG ESTATE": {
             "bound": {
                 "kmb": "I"
             },
@@ -352175,8 +352175,8 @@
             "jt": "81",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A32",
             "seq": 21,
@@ -352207,7 +352207,7 @@
                 ]
             }
         },
-        "A33+1+AIRPORT (GROUND TRANSPORTATION CENTRE)+Tuen Mun Road BBI": {
+        "A33+1+AIRPORT and HZMB Control Point+Tuen Mun Road BBI": {
             "bound": {
                 "kmb": "I"
             },
@@ -352287,8 +352287,8 @@
             "jt": "70",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A33",
             "seq": 33,
@@ -352331,7 +352331,7 @@
                 ]
             }
         },
-        "A33+1+TUEN MUN ROAD BBI+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A33+1+TUEN MUN ROAD BBI+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -352339,8 +352339,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "15.7",
@@ -352475,7 +352475,7 @@
                 ]
             }
         },
-        "A33+2+TUEN MUN ROAD BBI+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A33+2+TUEN MUN ROAD BBI+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -352483,8 +352483,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "15.7",
@@ -352592,7 +352592,7 @@
                 ]
             }
         },
-        "A33+3+AIRPORT (GROUND TRANSPORTATION CENTRE)+Tuen Mun Road BBI": {
+        "A33+3+AIRPORT and HZMB Control Point+Tuen Mun Road BBI": {
             "bound": {
                 "kmb": "I"
             },
@@ -352659,8 +352659,8 @@
             "jt": "78",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A33",
             "seq": 35,
@@ -352705,7 +352705,7 @@
                 ]
             }
         },
-        "A33X+1+AIRPORT (GROUND TRANSPORTATION CENTRE)+TUEN MUN (FU TAI ESTATE)": {
+        "A33X+1+AIRPORT and HZMB Control Point+TUEN MUN (FU TAI ESTATE)": {
             "bound": {
                 "kmb": "I"
             },
@@ -352811,8 +352811,8 @@
             "jt": "54",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A33X",
             "seq": 15,
@@ -352837,7 +352837,7 @@
                 ]
             }
         },
-        "A33X+1+TUEN MUN (FU TAI ESTATE)+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A33X+1+TUEN MUN (FU TAI ESTATE)+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -352845,8 +352845,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "15.7",
@@ -353018,7 +353018,7 @@
                 ]
             }
         },
-        "A33X+2+TUEN MUN (FU TAI ESTATE)+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A33X+2+TUEN MUN (FU TAI ESTATE)+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -353026,8 +353026,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "15.7",
@@ -353090,7 +353090,7 @@
                 ]
             }
         },
-        "A34+1+AIRPORT (GROUND TRANSPORTATION CENTRE)+HUNG SHUI KIU (HUNG YUEN ROAD)": {
+        "A34+1+AIRPORT and HZMB Control Point+HUNG SHUI KIU (HUNG YUEN ROAD)": {
             "bound": {
                 "kmb": "I"
             },
@@ -353176,8 +353176,8 @@
             "jt": "93",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A34",
             "seq": 29,
@@ -353216,7 +353216,7 @@
                 ]
             }
         },
-        "A34+1+HUNG SHUI KIU (HUNG YUEN ROAD)+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A34+1+HUNG SHUI KIU (HUNG YUEN ROAD)+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -353224,8 +353224,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "15.7",
@@ -353346,7 +353346,7 @@
                 ]
             }
         },
-        "A34+2+AIRPORT (GROUND TRANSPORTATION CENTRE)+HUNG SHUI KIU (HUNG YUEN ROAD)": {
+        "A34+2+AIRPORT and HZMB Control Point+HUNG SHUI KIU (HUNG YUEN ROAD)": {
             "bound": {
                 "kmb": "I"
             },
@@ -353403,8 +353403,8 @@
             "jt": "79",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A34",
             "seq": 31,
@@ -353445,7 +353445,7 @@
                 ]
             }
         },
-        "A34+2+Siu Hong Road+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A34+2+Siu Hong Road+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -353453,8 +353453,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "15.7",
@@ -353525,7 +353525,7 @@
                 ]
             }
         },
-        "A34+3+HUNG SHUI KIU (HUNG YUEN ROAD)+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A34+3+HUNG SHUI KIU (HUNG YUEN ROAD)+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -353533,8 +353533,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "15.7",
@@ -353634,7 +353634,7 @@
                 ]
             }
         },
-        "A34+4+Siu Hong Road+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A34+4+Siu Hong Road+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -353642,8 +353642,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "15.7",
@@ -355194,7 +355194,7 @@
                 ]
             }
         },
-        "A36+1+AIRPORT (GROUND TRANSPORTATION CENTRE)+KAM SHEUNG ROAD STATION": {
+        "A36+1+AIRPORT and HZMB Control Point+KAM SHEUNG ROAD STATION": {
             "bound": {
                 "kmb": "I"
             },
@@ -355305,8 +355305,8 @@
             "jt": "61",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A36",
             "seq": 17,
@@ -355333,7 +355333,7 @@
                 ]
             }
         },
-        "A36+1+KAM SHEUNG ROAD STATION+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A36+1+KAM SHEUNG ROAD STATION+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -355341,8 +355341,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "19.8",
@@ -355481,7 +355481,7 @@
                 ]
             }
         },
-        "A36+2+KAM SHEUNG ROAD STATION+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A36+2+KAM SHEUNG ROAD STATION+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -355489,8 +355489,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "19.8",
@@ -355559,7 +355559,7 @@
                 ]
             }
         },
-        "A36+3+AIRPORT (GROUND TRANSPORTATION CENTRE)+KAM SHEUNG ROAD STATION": {
+        "A36+3+AIRPORT and HZMB Control Point+KAM SHEUNG ROAD STATION": {
             "bound": {
                 "kmb": "I"
             },
@@ -355600,8 +355600,8 @@
             "jt": "69",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A36",
             "seq": 18,
@@ -355629,7 +355629,7 @@
                 ]
             }
         },
-        "A36+3+KAM SHEUNG ROAD STATION+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A36+3+KAM SHEUNG ROAD STATION+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -355637,8 +355637,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "19.8",
@@ -355706,7 +355706,7 @@
                 ]
             }
         },
-        "A37+1+AIRPORT (GROUND TRANSPORTATION CENTRE)+LONG PING STATION": {
+        "A37+1+AIRPORT and HZMB Control Point+LONG PING STATION": {
             "bound": {
                 "kmb": "I"
             },
@@ -355824,8 +355824,8 @@
             "jt": "80",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A37",
             "seq": 17,
@@ -355852,7 +355852,7 @@
                 ]
             }
         },
-        "A37+1+LONG PING STATION+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A37+1+LONG PING STATION+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -355860,8 +355860,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "19.8",
@@ -356002,7 +356002,7 @@
                 ]
             }
         },
-        "A37+2+AIRPORT (GROUND TRANSPORTATION CENTRE)+LONG PING STATION": {
+        "A37+2+AIRPORT and HZMB Control Point+LONG PING STATION": {
             "bound": {
                 "kmb": "I"
             },
@@ -356046,8 +356046,8 @@
             "jt": "87",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A37",
             "seq": 19,
@@ -356076,7 +356076,7 @@
                 ]
             }
         },
-        "A37+2+LONG PING STATION+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A37+2+LONG PING STATION+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -356084,8 +356084,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "19.8",
@@ -356158,7 +356158,7 @@
                 ]
             }
         },
-        "A38+1+AIRPORT (GROUND TRANSPORTATION CENTRE)+TSUEN WAN (ALLWAY GARDENS)": {
+        "A38+1+AIRPORT and HZMB Control Point+TSUEN WAN (ALLWAY GARDENS)": {
             "bound": {
                 "kmb": "I"
             },
@@ -356214,8 +356214,8 @@
             "jt": "93",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A38",
             "seq": 27,
@@ -356252,7 +356252,7 @@
                 ]
             }
         },
-        "A38+1+TSUEN WAN (ALLWAY GARDENS)+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A38+1+TSUEN WAN (ALLWAY GARDENS)+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -356260,8 +356260,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "19.8",
@@ -356352,7 +356352,7 @@
                 ]
             }
         },
-        "A41+1+AIRPORT (GROUND TRANSPORTATION CENTRE)+SHEK MUN ESTATE": {
+        "A41+1+AIRPORT and HZMB Control Point+SHEK MUN ESTATE": {
             "bound": {
                 "kmb": "I"
             },
@@ -356480,8 +356480,8 @@
             "jt": "83",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A41",
             "seq": 21,
@@ -356512,7 +356512,7 @@
                 ]
             }
         },
-        "A41+1+SHEK MUN ESTATE+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A41+1+SHEK MUN ESTATE+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -356520,8 +356520,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "23.4",
@@ -356632,7 +356632,7 @@
                 ]
             }
         },
-        "A41+3+AIRPORT (GROUND TRANSPORTATION CENTRE)+SHEK MUN ESTATE": {
+        "A41+3+AIRPORT and HZMB Control Point+SHEK MUN ESTATE": {
             "bound": {
                 "kmb": "I"
             },
@@ -356677,8 +356677,8 @@
             "jt": "79",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A41",
             "seq": 22,
@@ -356710,7 +356710,7 @@
                 ]
             }
         },
-        "A41+3+SHEK MUN ESTATE+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A41+3+SHEK MUN ESTATE+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -356718,8 +356718,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "23.4",
@@ -356793,7 +356793,7 @@
                 ]
             }
         },
-        "A41P+1+AIRPORT (GROUND TRANSPORTATION CENTRE)+WU KAI SHA STATION": {
+        "A41P+1+AIRPORT and HZMB Control Point+WU KAI SHA STATION": {
             "bound": {
                 "kmb": "I"
             },
@@ -356868,8 +356868,8 @@
             "jt": "91",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A41P",
             "seq": 22,
@@ -356901,7 +356901,7 @@
                 ]
             }
         },
-        "A41P+1+WU KAI SHA STATION+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A41P+1+WU KAI SHA STATION+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -356909,8 +356909,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "29",
@@ -356997,7 +356997,7 @@
                 ]
             }
         },
-        "A41P+2+AIRPORT (GROUND TRANSPORTATION CENTRE)+WU KAI SHA STATION": {
+        "A41P+2+AIRPORT and HZMB Control Point+WU KAI SHA STATION": {
             "bound": {
                 "kmb": "I"
             },
@@ -357047,8 +357047,8 @@
             "jt": "135",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A41P",
             "seq": 24,
@@ -357082,7 +357082,7 @@
                 ]
             }
         },
-        "A41P+3+AIRPORT (GROUND TRANSPORTATION CENTRE)+Sai Sha Residences Transport Interchange": {
+        "A41P+3+AIRPORT and HZMB Control Point+Sai Sha Residences Transport Interchange": {
             "bound": {
                 "kmb": "I"
             },
@@ -357134,8 +357134,8 @@
             "jt": "124",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A41P",
             "seq": 30,
@@ -357175,7 +357175,7 @@
                 ]
             }
         },
-        "A41P+3+Sai Sha Residences Transport Interchange+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A41P+3+Sai Sha Residences Transport Interchange+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -357183,8 +357183,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "29",
@@ -357266,7 +357266,7 @@
                 ]
             }
         },
-        "A42+1+AIRPORT (GROUND TRANSPORTATION CENTRE)+WONG NAI TAU": {
+        "A42+1+AIRPORT and HZMB Control Point+WONG NAI TAU": {
             "bound": {
                 "kmb": "I"
             },
@@ -357335,8 +357335,8 @@
             "jt": "87",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A42",
             "seq": 22,
@@ -357368,7 +357368,7 @@
                 ]
             }
         },
-        "A42+1+WONG NAI TAU+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A42+1+WONG NAI TAU+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -357376,8 +357376,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "23.4",
@@ -357470,7 +357470,7 @@
                 ]
             }
         },
-        "A43+1+AIRPORT (GROUND TRANSPORTATION CENTRE)+FANLING (LUEN WO HUI)": {
+        "A43+1+AIRPORT and HZMB Control Point+FANLING (LUEN WO HUI)": {
             "bound": {
                 "kmb": "I"
             },
@@ -357553,8 +357553,8 @@
             "jt": "92",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A43",
             "seq": 20,
@@ -357584,7 +357584,7 @@
                 ]
             }
         },
-        "A43+1+FANLING (LUEN WO HUI)+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A43+1+FANLING (LUEN WO HUI)+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -357592,8 +357592,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "32.4",
@@ -357694,7 +357694,7 @@
                 ]
             }
         },
-        "A43+2+FANLING (LUEN WO HUI)+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A43+2+FANLING (LUEN WO HUI)+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -357702,8 +357702,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "32.4",
@@ -357786,7 +357786,7 @@
                 ]
             }
         },
-        "A43P+1+AIRPORT (GROUND TRANSPORTATION CENTRE)+FANLING (LUEN WO HUI)": {
+        "A43P+1+AIRPORT and HZMB Control Point+FANLING (LUEN WO HUI)": {
             "bound": {
                 "kmb": "I"
             },
@@ -357828,8 +357828,8 @@
             "jt": "129",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A43P",
             "seq": 13,
@@ -357852,7 +357852,7 @@
                 ]
             }
         },
-        "A43P+1+FANLING (LUEN WO HUI)+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A43P+1+FANLING (LUEN WO HUI)+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -357860,8 +357860,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "32.4",
@@ -357922,7 +357922,7 @@
                 ]
             }
         },
-        "A43P+2+AIRPORT (GROUND TRANSPORTATION CENTRE)+FANLING (LUEN WO HUI)": {
+        "A43P+2+AIRPORT and HZMB Control Point+FANLING (LUEN WO HUI)": {
             "bound": {
                 "kmb": "I"
             },
@@ -357960,8 +357960,8 @@
             "jt": "80",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A43P",
             "seq": 15,
@@ -357986,7 +357986,7 @@
                 ]
             }
         },
-        "A43P+3+AIRPORT (GROUND TRANSPORTATION CENTRE)+QUEEN'S HILL": {
+        "A43P+3+AIRPORT and HZMB Control Point+QUEEN'S HILL": {
             "bound": {
                 "kmb": "I"
             },
@@ -358028,8 +358028,8 @@
             "jt": "101",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A43P",
             "seq": 20,
@@ -358059,7 +358059,7 @@
                 ]
             }
         },
-        "A43P+3+QUEEN'S HILL+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A43P+3+QUEEN'S HILL+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -358067,8 +358067,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "32.4",
@@ -358133,7 +358133,7 @@
                 ]
             }
         },
-        "A46+1+AIRPORT (GROUND TRANSPORTATION CENTRE)+Fo Tan (Royal Ascot)": {
+        "A46+1+AIRPORT and HZMB Control Point+Fo Tan (Royal Ascot)": {
             "bound": {
                 "kmb": "I"
             },
@@ -358222,8 +358222,8 @@
             "jt": "78",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A46",
             "seq": 18,
@@ -358251,7 +358251,7 @@
                 ]
             }
         },
-        "A46+1+Fo Tan (Royal Ascot)+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A46+1+Fo Tan (Royal Ascot)+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -358259,8 +358259,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "23.4",
@@ -358359,7 +358359,7 @@
                 ]
             }
         },
-        "A47X+1+AIRPORT (GROUND TRANSPORTATION CENTRE)+TAI PO (TAI WO)": {
+        "A47X+1+AIRPORT and HZMB Control Point+TAI PO (TAI WO)": {
             "bound": {
                 "kmb": "I"
             },
@@ -358405,8 +358405,8 @@
             "jt": "96",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A47X",
             "seq": 13,
@@ -358429,7 +358429,7 @@
                 ]
             }
         },
-        "A47X+1+TAI PO (TAI WO)+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A47X+1+TAI PO (TAI WO)+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -358437,8 +358437,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "29",
@@ -358518,7 +358518,7 @@
                 ]
             }
         },
-        "A47X+2+AIRPORT (GROUND TRANSPORTATION CENTRE)+TAI PO (TAI WO)": {
+        "A47X+2+AIRPORT and HZMB Control Point+TAI PO (TAI WO)": {
             "bound": {
                 "kmb": "I"
             },
@@ -358564,8 +358564,8 @@
             "jt": "103",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A47X",
             "seq": 21,
@@ -358596,7 +358596,7 @@
                 ]
             }
         },
-        "A47X+2+TAI PO (TAI WO)+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A47X+2+TAI PO (TAI WO)+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -358604,8 +358604,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "29",
@@ -358688,7 +358688,7 @@
                 ]
             }
         },
-        "A47X+3+AIRPORT (GROUND TRANSPORTATION CENTRE)+TAI PO (TAI WO)": {
+        "A47X+3+AIRPORT and HZMB Control Point+TAI PO (TAI WO)": {
             "bound": {
                 "kmb": "I"
             },
@@ -358732,8 +358732,8 @@
             "jt": "94",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A47X",
             "seq": 22,
@@ -358765,7 +358765,7 @@
                 ]
             }
         },
-        "A47X+3+TAI PO (TAI WO)+AIRPORT (GROUND TRANSPORTATION CENTRE)": {
+        "A47X+3+TAI PO (TAI WO)+AIRPORT and HZMB Control Point": {
             "bound": {
                 "kmb": "O"
             },
@@ -358773,8 +358773,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "fares": [
                 "29",
@@ -358856,7 +358856,7 @@
                 ]
             }
         },
-        "A47X+4+AIRPORT (GROUND TRANSPORTATION CENTRE)+TAI PO (TAI WO)": {
+        "A47X+4+AIRPORT and HZMB Control Point+TAI PO (TAI WO)": {
             "bound": {
                 "kmb": "I"
             },
@@ -358894,8 +358894,8 @@
             "jt": "118",
             "nlbId": null,
             "orig": {
-                "en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
-                "zh": "\u6a5f\u5834(\u5730\u9762\u904b\u8f38\u4e2d\u5fc3)"
+                "en": "AIRPORT and HZMB Control Point",
+                "zh": "\u6a5f\u5834\u53ca\u6e2f\u73e0\u6fb3\u5927\u6a4b"
             },
             "route": "A47X",
             "seq": 15,
@@ -359843,46 +359843,6 @@
                     "14157BA5C06B0B6B",
                     "F63C4B8B958E9830",
                     "78AD2432201EF5EE"
-                ]
-            }
-        },
-        "B11+6+TIN FU+HUANGGANG PORT": {
-            "bound": {
-                "kmb": "O"
-            },
-            "co": [
-                "kmb"
-            ],
-            "dest": {
-                "en": "HUANGGANG PORT",
-                "zh": "\u7687\u5d17\u53e3\u5cb8"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "TIN FU",
-                "zh": "\u5929\u5bcc"
-            },
-            "route": "B11",
-            "seq": 11,
-            "serviceType": "6",
-            "stops": {
-                "kmb": [
-                    "D834EE67780F47CD",
-                    "95BF1D17F9384903",
-                    "8B1F380BC39C296A",
-                    "86994D888EA44362",
-                    "53009E652261F274",
-                    "C5C4CC54C2C0A086",
-                    "195C77D59929A348",
-                    "A17734ECA4DFAC93",
-                    "E01BA1321937DA5A",
-                    "90EB316DB1182D86",
-                    "C9A6689E84F83D1A"
                 ]
             }
         },
@@ -763633,10 +763593,6 @@
             ],
             [
                 "lrtfeeder",
-                "K73-D090"
-            ],
-            [
-                "lrtfeeder",
                 "K73-U080"
             ],
             [
@@ -787438,10 +787394,6 @@
             [
                 "kmb",
                 "B6C73B7C3607611B"
-            ],
-            [
-                "kmb",
-                "E01BA1321937DA5A"
             ],
             [
                 "lightRail",

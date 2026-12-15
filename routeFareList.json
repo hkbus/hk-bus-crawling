@@ -171794,113 +171794,6 @@
                 ]
             }
         },
-        "47P+1+Wong Chuk Hang+Kennedy Town": {
-            "bound": {
-                "ctb": "I"
-            },
-            "co": [
-                "ctb"
-            ],
-            "dest": {
-                "en": "Kennedy Town",
-                "zh": "\u5805\u5c3c\u5730\u57ce"
-            },
-            "fares": [
-                "7.1",
-                "7.1",
-                "7.1",
-                "7.1",
-                "7.1",
-                "7.1",
-                "7.1",
-                "7.1",
-                "7.1",
-                "7.1",
-                "7.1",
-                "7.1",
-                "7.1",
-                "7.1",
-                "7.1",
-                "6.8",
-                "6.8",
-                "6.8",
-                "6.8",
-                "6.8",
-                "6.8",
-                "6.8",
-                "6.8",
-                "6.8",
-                "6.8",
-                "6.8",
-                "6.8",
-                "6.8",
-                "6.8",
-                "6.8"
-            ],
-            "faresHoliday": null,
-            "freq": {
-                "1": {
-                    "1305": null
-                },
-                "16": {
-                    "1500": null
-                },
-                "2": {
-                    "1500": null
-                },
-                "4": {
-                    "1500": null
-                },
-                "8": {
-                    "1500": null
-                }
-            },
-            "gtfsId": "1000693",
-            "jt": "36",
-            "nlbId": null,
-            "orig": {
-                "en": "Wong Chuk Hang",
-                "zh": "\u9ec3\u7af9\u5751"
-            },
-            "route": "47P",
-            "seq": 31,
-            "serviceType": 1,
-            "stops": {
-                "ctb": [
-                    "002223",
-                    "002390",
-                    "002357",
-                    "002358",
-                    "002160",
-                    "002161",
-                    "002162",
-                    "002163",
-                    "002261",
-                    "002328",
-                    "002320",
-                    "002329",
-                    "002321",
-                    "002322",
-                    "002665",
-                    "002330",
-                    "002324",
-                    "002325",
-                    "002332",
-                    "002331",
-                    "002395",
-                    "002306",
-                    "002326",
-                    "001159",
-                    "001160",
-                    "001161",
-                    "001162",
-                    "001163",
-                    "001022",
-                    "002692",
-                    "001081"
-                ]
-            }
-        },
         "47S+1+Mong Kok+Tuen Mun Pier-Head": {
             "bound": {
                 "gmb": "I"
@@ -185202,39 +185095,6 @@
                 ]
             }
         },
-        "50K+1+Castle Peak Hospital+Tuen Mun Station": {
-            "bound": {
-                "ctb": "I"
-            },
-            "co": [
-                "ctb"
-            ],
-            "dest": {
-                "en": "Tuen Mun Station",
-                "zh": "\u5c6f\u9580\u7ad9"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "Castle Peak Hospital",
-                "zh": "\u9752\u5c71\u91ab\u9662"
-            },
-            "route": "50K",
-            "seq": 4,
-            "serviceType": 1,
-            "stops": {
-                "ctb": [
-                    "004020",
-                    "003257",
-                    "003216",
-                    "003361"
-                ]
-            }
-        },
         "50K+1+Hang Tau+Sheung Shui Station": {
             "bound": {
                 "gmb": "I"
@@ -186108,39 +185968,6 @@
                     "20013006",
                     "20013014",
                     "20013015"
-                ]
-            }
-        },
-        "50K+1+Tuen Mun Station+Castle Peak Hospital": {
-            "bound": {
-                "ctb": "O"
-            },
-            "co": [
-                "ctb"
-            ],
-            "dest": {
-                "en": "Castle Peak Hospital",
-                "zh": "\u9752\u5c71\u91ab\u9662"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "Tuen Mun Station",
-                "zh": "\u5c6f\u9580\u7ad9"
-            },
-            "route": "50K",
-            "seq": 4,
-            "serviceType": 1,
-            "stops": {
-                "ctb": [
-                    "003361",
-                    "003757",
-                    "003265",
-                    "004020"
                 ]
             }
         },
@@ -271099,18 +270926,48 @@
                 "en": "Tseung Kwan O Industrial Estate (via: LOHAS Park)",
                 "zh": "\u5c07\u8ecd\u6fb3\u5de5\u696d\u90a8 (\u7d93:\u65e5\u51fa\u5eb7\u57ce)"
             },
-            "fares": null,
+            "fares": [
+                "14.6",
+                "14.6",
+                "14.6",
+                "14.6",
+                "14.6",
+                "14.6",
+                "13.3",
+                "13.3",
+                "13.3",
+                "13.3",
+                "13.3",
+                "10.7",
+                "10.7",
+                "10.7",
+                "10.7",
+                "8.5",
+                "8.5",
+                "8.5",
+                "8.5",
+                "8.5",
+                "8.5",
+                "8.5",
+                "8.5"
+            ],
             "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
+            "freq": {
+                "287": {
+                    "1750": null,
+                    "1805": null,
+                    "1820": null
+                }
+            },
+            "gtfsId": "1000313",
+            "jt": "95",
             "nlbId": null,
             "orig": {
                 "en": "Cheung Sha Wan (Hoi Tat)",
                 "zh": "\u9577\u6c99\u7063 (\u6d77\u9054)"
             },
             "route": "795",
-            "seq": 22,
+            "seq": 24,
             "serviceType": 1,
             "stops": {
                 "ctb": [
@@ -271125,8 +270982,10 @@
                     "001558",
                     "001562",
                     "001564",
-                    "001471",
-                    "001606",
+                    "001567",
+                    "002811",
+                    "001482",
+                    "001586",
                     "003786",
                     "002928",
                     "002929",
@@ -271149,60 +271008,6 @@
             "dest": {
                 "en": "Cheung Sha Wan (Hoi Tat)",
                 "zh": "\u9577\u6c99\u7063 (\u6d77\u9054)"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "Tseung Kwan O Industrial Estate (via: LOHAS Park)",
-                "zh": "\u5c07\u8ecd\u6fb3\u5de5\u696d\u90a8 (\u7d93:\u65e5\u51fa\u5eb7\u57ce)"
-            },
-            "route": "795",
-            "seq": 25,
-            "serviceType": 1,
-            "stops": {
-                "ctb": [
-                    "002923",
-                    "002924",
-                    "002925",
-                    "002926",
-                    "002927",
-                    "002928",
-                    "002929",
-                    "003329",
-                    "002919",
-                    "002920",
-                    "003785",
-                    "003787",
-                    "003826",
-                    "003788",
-                    "001769",
-                    "003152",
-                    "001549",
-                    "001553",
-                    "001396",
-                    "001423",
-                    "001517",
-                    "001436",
-                    "001437",
-                    "003228",
-                    "003794"
-                ]
-            }
-        },
-        "795+1+Tseung Kwan O Industrial Estate+Cheung Wah Street, Cheung Sha Wan Road": {
-            "bound": {
-                "ctb": "OI"
-            },
-            "co": [
-                "ctb"
-            ],
-            "dest": {
-                "en": "Cheung Wah Street, Cheung Sha Wan Road",
-                "zh": "\u660c\u83ef\u8857, \u9577\u6c99\u7063\u9053"
             },
             "fares": [
                 "14.6",
@@ -271241,8 +271046,8 @@
             "jt": "95",
             "nlbId": null,
             "orig": {
-                "en": "Tseung Kwan O Industrial Estate",
-                "zh": "\u5c07\u8ecd\u6fb3\u5de5\u696d\u90a8"
+                "en": "Tseung Kwan O Industrial Estate (via: LOHAS Park)",
+                "zh": "\u5c07\u8ecd\u6fb3\u5de5\u696d\u90a8 (\u7d93:\u65e5\u51fa\u5eb7\u57ce)"
             },
             "route": "795",
             "seq": 24,
@@ -271260,19 +271065,19 @@
                     "002919",
                     "002920",
                     "003785",
-                    "001769",
+                    "002862",
+                    "001483",
+                    "001546",
                     "003152",
                     "001549",
                     "001553",
                     "001396",
                     "001423",
-                    "003794",
-                    "003794",
-                    "003229",
-                    "003700",
                     "001517",
                     "001436",
-                    "001437"
+                    "001437",
+                    "003228",
+                    "003794"
                 ]
             }
         },
@@ -419122,423 +418927,6 @@
                 ]
             }
         },
-        "PN1+1+MTR TSUEN WAN WEST STATION+WAN CHAI HARBOUR PROMENADE": {
-            "bound": {
-                "kmb": "O"
-            },
-            "co": [
-                "kmb"
-            ],
-            "dest": {
-                "en": "WAN CHAI HARBOUR PROMENADE",
-                "zh": "\u7063\u4ed4\u6d77\u6ff1"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "MTR TSUEN WAN WEST STATION",
-                "zh": "\u6e2f\u9435\u8343\u7063\u897f\u7ad9"
-            },
-            "route": "PN1",
-            "seq": 6,
-            "serviceType": "1",
-            "stops": {
-                "kmb": [
-                    "A02CB1283981A937",
-                    "658F28C339443C17",
-                    "1E5B31D284632D4B",
-                    "6DED9BB3FAD04626",
-                    "23EC94A5FAA1E5A3",
-                    "232DC1B2BE92C86F"
-                ]
-            }
-        },
-        "PN1+1+WAN CHAI HARBOUR PROMENADE+MTR TSUEN WAN WEST STATION": {
-            "bound": {
-                "kmb": "I"
-            },
-            "co": [
-                "kmb"
-            ],
-            "dest": {
-                "en": "MTR TSUEN WAN WEST STATION",
-                "zh": "\u6e2f\u9435\u8343\u7063\u897f\u7ad9"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "WAN CHAI HARBOUR PROMENADE",
-                "zh": "\u7063\u4ed4\u6d77\u6ff1"
-            },
-            "route": "PN1",
-            "seq": 6,
-            "serviceType": "1",
-            "stops": {
-                "kmb": [
-                    "232DC1B2BE92C86F",
-                    "23EC94A5FAA1E5A3",
-                    "6DED9BB3FAD04626",
-                    "1E5B31D284632D4B",
-                    "658F28C339443C17",
-                    "A02CB1283981A937"
-                ]
-            }
-        },
-        "PN2+1+Hong Kong Palace Museum+MOKO": {
-            "bound": {
-                "kmb": "I"
-            },
-            "co": [
-                "kmb"
-            ],
-            "dest": {
-                "en": "MOKO",
-                "zh": "\u65fa\u89d2MOKO"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "Hong Kong Palace Museum",
-                "zh": "\u9999\u6e2f\u6545\u5bae\u6587\u5316\u535a\u7269\u9928"
-            },
-            "route": "PN2",
-            "seq": 5,
-            "serviceType": "1",
-            "stops": {
-                "kmb": [
-                    "F050648C108571ED",
-                    "8125708E7EC47977",
-                    "95A40BF00DBAB2B8",
-                    "A65DB62CC52715BE",
-                    "75FFC628A4FF6594"
-                ]
-            }
-        },
-        "PN2+1+MOKO+Hong Kong Palace Museum": {
-            "bound": {
-                "kmb": "O"
-            },
-            "co": [
-                "kmb"
-            ],
-            "dest": {
-                "en": "Hong Kong Palace Museum",
-                "zh": "\u9999\u6e2f\u6545\u5bae\u6587\u5316\u535a\u7269\u9928"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "MOKO",
-                "zh": "\u65fa\u89d2MOKO"
-            },
-            "route": "PN2",
-            "seq": 5,
-            "serviceType": "1",
-            "stops": {
-                "kmb": [
-                    "75FFC628A4FF6594",
-                    "A65DB62CC52715BE",
-                    "95A40BF00DBAB2B8",
-                    "8125708E7EC47977",
-                    "F050648C108571ED"
-                ]
-            }
-        },
-        "PN3+1+PopWalk+WAN CHAI HARBOUR PROMENADE": {
-            "bound": {
-                "kmb": "O"
-            },
-            "co": [
-                "kmb"
-            ],
-            "dest": {
-                "en": "WAN CHAI HARBOUR PROMENADE",
-                "zh": "\u7063\u4ed4\u6d77\u6ff1"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "PopWalk",
-                "zh": "PopWalk \u5929\u6649\u6ed9"
-            },
-            "route": "PN3",
-            "seq": 7,
-            "serviceType": "1",
-            "stops": {
-                "kmb": [
-                    "06CC6423AA236B72",
-                    "DE8AB4B54CD3D4F2",
-                    "90C2A33012A6F44E",
-                    "1E5B31D284632D4B",
-                    "6DED9BB3FAD04626",
-                    "23EC94A5FAA1E5A3",
-                    "232DC1B2BE92C86F"
-                ]
-            }
-        },
-        "PN3+1+WAN CHAI HARBOUR PROMENADE+PopWalk": {
-            "bound": {
-                "kmb": "I"
-            },
-            "co": [
-                "kmb"
-            ],
-            "dest": {
-                "en": "PopWalk",
-                "zh": "PopWalk \u5929\u6649\u6ed9"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "WAN CHAI HARBOUR PROMENADE",
-                "zh": "\u7063\u4ed4\u6d77\u6ff1"
-            },
-            "route": "PN3",
-            "seq": 6,
-            "serviceType": "1",
-            "stops": {
-                "kmb": [
-                    "232DC1B2BE92C86F",
-                    "23EC94A5FAA1E5A3",
-                    "6DED9BB3FAD04626",
-                    "1E5B31D284632D4B",
-                    "DE8AB4B54CD3D4F2",
-                    "06CC6423AA236B72"
-                ]
-            }
-        },
-        "PN4+1+HONG KONG PALACE MUSEUM+Ma On Shan Plaza ( On Chun Street)": {
-            "bound": {
-                "kmb": "I"
-            },
-            "co": [
-                "kmb"
-            ],
-            "dest": {
-                "en": "Ma On Shan Plaza ( On Chun Street)",
-                "zh": "\u99ac\u978d\u5c71\u5ee3\u57f8(\u978d\u99ff\u8857)"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "HONG KONG PALACE MUSEUM",
-                "zh": "\u9999\u6e2f\u6545\u5bae\u6587\u5316\u535a\u7269\u9928"
-            },
-            "route": "PN4",
-            "seq": 5,
-            "serviceType": "1",
-            "stops": {
-                "kmb": [
-                    "F050648C108571ED",
-                    "8125708E7EC47977",
-                    "95A40BF00DBAB2B8",
-                    "637D60221581EE14",
-                    "AE77FAE78AB50667"
-                ]
-            }
-        },
-        "PN4+1+Ma On Shan Plaza ( On Chun Street)+HONG KONG PALACE MUSEUM": {
-            "bound": {
-                "kmb": "O"
-            },
-            "co": [
-                "kmb"
-            ],
-            "dest": {
-                "en": "HONG KONG PALACE MUSEUM",
-                "zh": "\u9999\u6e2f\u6545\u5bae\u6587\u5316\u535a\u7269\u9928"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "Ma On Shan Plaza ( On Chun Street)",
-                "zh": "\u99ac\u978d\u5c71\u5ee3\u57f8(\u978d\u99ff\u8857)"
-            },
-            "route": "PN4",
-            "seq": 5,
-            "serviceType": "1",
-            "stops": {
-                "kmb": [
-                    "AE77FAE78AB50667",
-                    "637D60221581EE14",
-                    "95A40BF00DBAB2B8",
-                    "8125708E7EC47977",
-                    "F050648C108571ED"
-                ]
-            }
-        },
-        "PN5+1+Hyatt Centric Victoria Harbour Hong Kong+MA WAN(PAK YAN ROAD)": {
-            "bound": {
-                "kmb": "I"
-            },
-            "co": [
-                "kmb"
-            ],
-            "dest": {
-                "en": "MA WAN(PAK YAN ROAD)",
-                "zh": "\u99ac\u7063(\u73c0\u6b23\u8def)"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "Hyatt Centric Victoria Harbour Hong Kong",
-                "zh": "\u5317\u89d2\u9999\u6e2f\u7dad\u6e2f\u51f1\u6085\u5c1a\u8403\u9152\u5e97"
-            },
-            "route": "PN5",
-            "seq": 7,
-            "serviceType": "1",
-            "stops": {
-                "kmb": [
-                    "90C2A33012A6F44E",
-                    "6DED9BB3FAD04626",
-                    "1E5B31D284632D4B",
-                    "232DC1B2BE92C86F",
-                    "23EC94A5FAA1E5A3",
-                    "A8DC6F85E7043234",
-                    "4B792EF191200C0D"
-                ]
-            }
-        },
-        "PN5+1+MA WAN(PAK YAN ROAD)+Hyatt Centric Victoria Harbour Hong Kong": {
-            "bound": {
-                "kmb": "O"
-            },
-            "co": [
-                "kmb"
-            ],
-            "dest": {
-                "en": "Hyatt Centric Victoria Harbour Hong Kong",
-                "zh": "\u5317\u89d2\u9999\u6e2f\u7dad\u6e2f\u51f1\u6085\u5c1a\u8403\u9152\u5e97"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "MA WAN(PAK YAN ROAD)",
-                "zh": "\u99ac\u7063(\u73c0\u6b23\u8def)"
-            },
-            "route": "PN5",
-            "seq": 7,
-            "serviceType": "1",
-            "stops": {
-                "kmb": [
-                    "4B792EF191200C0D",
-                    "A8DC6F85E7043234",
-                    "23EC94A5FAA1E5A3",
-                    "232DC1B2BE92C86F",
-                    "1E5B31D284632D4B",
-                    "6DED9BB3FAD04626",
-                    "90C2A33012A6F44E"
-                ]
-            }
-        },
-        "PN6+1+Avenue of Stars+MTR TSUEN WAN WEST STATION": {
-            "bound": {
-                "kmb": "I"
-            },
-            "co": [
-                "kmb"
-            ],
-            "dest": {
-                "en": "MTR TSUEN WAN WEST STATION",
-                "zh": "\u8343\u7063\u897f\u7ad9"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "Avenue of Stars",
-                "zh": "\u661f\u5149\u5927\u9053"
-            },
-            "route": "PN6",
-            "seq": 5,
-            "serviceType": "1",
-            "stops": {
-                "kmb": [
-                    "95A40BF00DBAB2B8",
-                    "8125708E7EC47977",
-                    "F050648C108571ED",
-                    "7033D904840D5F18",
-                    "A02CB1283981A937"
-                ]
-            }
-        },
-        "PN6+1+MTR TSUEN WAN WEST STATION+Avenue of Stars": {
-            "bound": {
-                "kmb": "O"
-            },
-            "co": [
-                "kmb"
-            ],
-            "dest": {
-                "en": "Avenue of Stars",
-                "zh": "\u661f\u5149\u5927\u9053"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "MTR TSUEN WAN WEST STATION",
-                "zh": "\u8343\u7063\u897f\u7ad9"
-            },
-            "route": "PN6",
-            "seq": 5,
-            "serviceType": "1",
-            "stops": {
-                "kmb": [
-                    "A02CB1283981A937",
-                    "7033D904840D5F18",
-                    "F050648C108571ED",
-                    "8125708E7EC47977",
-                    "95A40BF00DBAB2B8"
-                ]
-            }
-        },
         "R11+1+Disneyland+North Point Ferry Pier": {
             "bound": {
                 "ctb": "O"
@@ -444640,8 +444028,8 @@
         },
         "002435": {
             "location": {
-                "lat": 22.278720922091,
-                "lng": 114.17909682053
+                "lat": 22.278693762091,
+                "lng": 114.17900366053
             },
             "name": {
                 "en": "Tonnochy Road, Hennessy Road",
@@ -450824,7 +450212,7 @@
                 "lng": 114.17220764053
             },
             "name": {
-                "en": "Peninsula Hotel, Nathan Road",
+                "en": "The Peninsula, Nathan Road",
                 "zh": "\u534a\u5cf6\u9152\u5e97, \u5f4c\u6566\u9053"
             }
         },
@@ -457236,16 +456624,6 @@
             "name": {
                 "en": "Ching Tin Estate",
                 "zh": "\u83c1\u7530\u90a8"
-            }
-        },
-        "004020": {
-            "location": {
-                "lat": 22.408763592091,
-                "lng": 113.97233835053
-            },
-            "name": {
-                "en": "Castle Peak Hospital",
-                "zh": "\u9752\u5c71\u91ab\u9662"
             }
         },
         "00408DDF35401A43": {
@@ -466266,16 +465644,6 @@
             "name": {
                 "en": "ST. TERESA'S HOSPITAL",
                 "zh": "\u8056\u5fb7\u808b\u6492\u91ab\u9662"
-            }
-        },
-        "1E5B31D284632D4B": {
-            "location": {
-                "lat": 22.280452,
-                "lng": 114.186862
-            },
-            "name": {
-                "en": "Victoria Park",
-                "zh": "\u7dad\u591a\u5229\u4e9e\u516c\u5712"
             }
         },
         "1E5EADCD9F424F07": {
@@ -515758,16 +515126,6 @@
                 "zh": "\u5317\u570d"
             }
         },
-        "23EC94A5FAA1E5A3": {
-            "location": {
-                "lat": 22.286032,
-                "lng": 114.161172
-            },
-            "name": {
-                "en": "CENTRAL HARBOURFRONT",
-                "zh": "\u4e2d\u74b0\u6d77\u6ff1"
-            }
-        },
         "23F3D6C7BDAD87EB": {
             "location": {
                 "lat": 22.314039,
@@ -534928,16 +534286,6 @@
                 "zh": "\u8354\u679d\u89d2\u5df4\u58eb\u7e3d\u7ad9"
             }
         },
-        "637D60221581EE14": {
-            "location": {
-                "lat": 22.374122,
-                "lng": 114.179446
-            },
-            "name": {
-                "en": "Tai Wai Station (Tsuen Nam Road)",
-                "zh": "\u5927\u570d\u7ad9(\u6751\u5357\u9053)"
-            }
-        },
         "6386333EDAC64C96": {
             "location": {
                 "lat": 22.44426,
@@ -535586,16 +534934,6 @@
             "name": {
                 "en": "MUK TAI STREET",
                 "zh": "\u6c90\u6cf0\u8857"
-            }
-        },
-        "658F28C339443C17": {
-            "location": {
-                "lat": 22.314364,
-                "lng": 114.164318
-            },
-            "name": {
-                "en": "Olympic (Hoi Wang Road)",
-                "zh": "\u5967\u904b(\u6d77\u6cd3\u9053)"
             }
         },
         "659365A8AB2B98E9": {
@@ -538468,16 +537806,6 @@
                 "zh": "\u5c71\u7fe0\u82d1"
             }
         },
-        "7033D904840D5F18": {
-            "location": {
-                "lat": 22.334115,
-                "lng": 114.142578
-            },
-            "name": {
-                "en": "Manhattan Hill",
-                "zh": "\u66fc\u514b\u9813\u5c71"
-            }
-        },
         "70349D91EC82AFE1": {
             "location": {
                 "lat": 22.336449,
@@ -539966,16 +539294,6 @@
             "name": {
                 "en": "KWOK SHUI ROAD PARK",
                 "zh": "\u570b\u745e\u8def\u516c\u5712"
-            }
-        },
-        "75FFC628A4FF6594": {
-            "location": {
-                "lat": 22.324613,
-                "lng": 114.17257
-            },
-            "name": {
-                "en": "MOKO",
-                "zh": "\u65fa\u89d2MOKO"
             }
         },
         "76": {
@@ -542646,16 +541964,6 @@
             "name": {
                 "en": "SHEK KONG",
                 "zh": "\u77f3\u5d17"
-            }
-        },
-        "8125708E7EC47977": {
-            "location": {
-                "lat": 22.294988,
-                "lng": 114.171243
-            },
-            "name": {
-                "en": "The Peninsula",
-                "zh": "\u534a\u5cf6\u9152\u5e97"
             }
         },
         "81293E4174C24FD5": {
@@ -547998,16 +547306,6 @@
                 "zh": "\u8859\u524d\u570d\u9053"
             }
         },
-        "95A40BF00DBAB2B8": {
-            "location": {
-                "lat": 22.296511,
-                "lng": 114.177189
-            },
-            "name": {
-                "en": "Avenue of Stars",
-                "zh": "\u661f\u5149\u5927\u9053"
-            }
-        },
         "95A8334E0385A5E7": {
             "location": {
                 "lat": 22.359562,
@@ -552498,16 +551796,6 @@
                 "zh": "\u571f\u74dc\u576a"
             }
         },
-        "A65DB62CC52715BE": {
-            "location": {
-                "lat": 22.302083,
-                "lng": 114.182547
-            },
-            "name": {
-                "en": "HUNG HOM STATION",
-                "zh": "\u7d05\u78e1\u7ad9"
-            }
-        },
         "A66159E033DDEA04": {
             "location": {
                 "lat": 22.372606,
@@ -553326,16 +552614,6 @@
             "name": {
                 "en": "LEUNG SHEK CHEE COLLEGE",
                 "zh": "\u6881\u5f0f\u829d\u66f8\u9662"
-            }
-        },
-        "A8DC6F85E7043234": {
-            "location": {
-                "lat": 22.359745,
-                "lng": 114.107757
-            },
-            "name": {
-                "en": "TSING YI STATION",
-                "zh": "\u9752\u8863\u7ad9"
             }
         },
         "A8E0D10D79497444": {
@@ -567256,16 +566534,6 @@
             "name": {
                 "en": "HEUNG TO MIDDLE SCHOOL",
                 "zh": "\u9999\u5cf6\u4e2d\u5b78"
-            }
-        },
-        "DE8AB4B54CD3D4F2": {
-            "location": {
-                "lat": 22.296803,
-                "lng": 114.269336
-            },
-            "name": {
-                "en": "LOHAS PARK STATION",
-                "zh": "\u5eb7\u57ce\u7ad9"
             }
         },
         "DE925628D8747F6D": {
@@ -586805,6 +586073,10 @@
             ],
             [
                 "kmb",
+                "90C2A33012A6F44E"
+            ],
+            [
+                "kmb",
                 "97610D724858CEC0"
             ],
             [
@@ -602352,10 +601624,6 @@
             [
                 "ctb",
                 "002432"
-            ],
-            [
-                "kmb",
-                "6DED9BB3FAD04626"
             ]
         ],
         "002432": [
@@ -602418,10 +601686,6 @@
             [
                 "mtr",
                 "WAC"
-            ],
-            [
-                "kmb",
-                "6DED9BB3FAD04626"
             ]
         ],
         "002434": [
@@ -602444,6 +601708,10 @@
         ],
         "002435": [
             [
+                "kmb",
+                "1FFFFBAE28F48D03"
+            ],
+            [
                 "gmb",
                 "20000053"
             ],
@@ -602458,10 +601726,6 @@
             [
                 "kmb",
                 "B4F3F0D547580CE2"
-            ],
-            [
-                "kmb",
-                "1FFFFBAE28F48D03"
             ],
             [
                 "kmb",
@@ -605728,10 +604992,6 @@
             [
                 "kmb",
                 "6E4C75B59DEF3D89"
-            ],
-            [
-                "kmb",
-                "658F28C339443C17"
             ]
         ],
         "002862": [
@@ -605778,10 +605038,6 @@
             [
                 "gmb",
                 "20000872"
-            ],
-            [
-                "kmb",
-                "658F28C339443C17"
             ],
             [
                 "kmb",
@@ -609956,28 +609212,8 @@
                 "K58-D120"
             ],
             [
-                "lightRail",
-                "LR160"
-            ],
-            [
-                "ctb",
-                "003266"
-            ],
-            [
                 "kmb",
                 "1F6BFDF34BABCE6A"
-            ],
-            [
-                "gmb",
-                "20001402"
-            ],
-            [
-                "kmb",
-                "F307FDA96A1DF9A2"
-            ],
-            [
-                "lrtfeeder",
-                "K58-U110"
             ]
         ],
         "003258": [
@@ -610055,14 +609291,6 @@
             ],
             [
                 "kmb",
-                "4CF25CB2C36E36F0"
-            ],
-            [
-                "kmb",
-                "692B63F1A1F42D8C"
-            ],
-            [
-                "kmb",
                 "7C2F503A3743D32D"
             ],
             [
@@ -610090,10 +609318,6 @@
             [
                 "lightRail",
                 "LR160"
-            ],
-            [
-                "ctb",
-                "003257"
             ]
         ],
         "003267": [
@@ -610376,10 +609600,6 @@
             [
                 "kmb",
                 "1864222D8939BD69"
-            ],
-            [
-                "kmb",
-                "95A40BF00DBAB2B8"
             ]
         ],
         "003303": [
@@ -610913,6 +610133,10 @@
         "003361": [
             [
                 "kmb",
+                "0678C85600B1A019"
+            ],
+            [
+                "kmb",
                 "69EA07FBAB612E68"
             ],
             [
@@ -610920,8 +610144,20 @@
                 "79D68EE7C6CBAB9D"
             ],
             [
+                "gmb",
+                "20011812"
+            ],
+            [
+                "kmb",
+                "DBD6820299653B4E"
+            ],
+            [
                 "kmb",
                 "D74B67D55C63895F"
+            ],
+            [
+                "mtr",
+                "TUM"
             ]
         ],
         "003363": [
@@ -613636,6 +612872,10 @@
             [
                 "kmb",
                 "F6C81A30F7110D53"
+            ],
+            [
+                "kmb",
+                "A02CB1283981A937"
             ]
         ],
         "003599": [
@@ -617368,10 +616608,6 @@
                 "C88DEC0AF0D1102B"
             ],
             [
-                "kmb",
-                "6DED9BB3FAD04626"
-            ],
-            [
                 "ctb",
                 "002432"
             ]
@@ -618895,10 +618131,6 @@
             ],
             [
                 "kmb",
-                "6DED9BB3FAD04626"
-            ],
-            [
-                "kmb",
                 "B3C1A7541DDBB708"
             ],
             [
@@ -619242,6 +618474,10 @@
             [
                 "kmb",
                 "5823104B79279940"
+            ],
+            [
+                "kmb",
+                "A02CB1283981A937"
             ],
             [
                 "kmb",
@@ -619779,6 +619015,10 @@
             ]
         ],
         "0678C85600B1A019": [
+            [
+                "ctb",
+                "003361"
+            ],
             [
                 "gmb",
                 "20011812"
@@ -627700,10 +626940,6 @@
             [
                 "mtr",
                 "WAC"
-            ],
-            [
-                "kmb",
-                "6DED9BB3FAD04626"
             ]
         ],
         "16D37394ECACA7AD": [
@@ -628894,10 +628130,6 @@
             [
                 "ctb",
                 "003302"
-            ],
-            [
-                "kmb",
-                "95A40BF00DBAB2B8"
             ]
         ],
         "186754E04899194F": [
@@ -629450,6 +628682,10 @@
             [
                 "kmb",
                 "F6C81A30F7110D53"
+            ],
+            [
+                "kmb",
+                "A02CB1283981A937"
             ]
         ],
         "195": [
@@ -630171,10 +629407,6 @@
             ],
             [
                 "kmb",
-                "6DED9BB3FAD04626"
-            ],
-            [
-                "kmb",
                 "B3C1A7541DDBB708"
             ],
             [
@@ -630638,10 +629870,6 @@
             [
                 "gmb",
                 "20000868"
-            ],
-            [
-                "kmb",
-                "658F28C339443C17"
             ],
             [
                 "kmb",
@@ -632646,6 +631874,10 @@
         ],
         "1FFFFBAE28F48D03": [
             [
+                "ctb",
+                "002435"
+            ],
+            [
                 "gmb",
                 "20014883"
             ],
@@ -632656,10 +631888,6 @@
             [
                 "kmb",
                 "B4F3F0D547580CE2"
-            ],
-            [
-                "ctb",
-                "002435"
             ],
             [
                 "gmb",
@@ -632990,10 +632218,6 @@
             [
                 "ctb",
                 "002432"
-            ],
-            [
-                "kmb",
-                "6DED9BB3FAD04626"
             ]
         ],
         "20000053": [
@@ -634116,6 +633340,10 @@
             [
                 "ctb",
                 "001256"
+            ],
+            [
+                "kmb",
+                "90C2A33012A6F44E"
             ],
             [
                 "kmb",
@@ -635996,10 +635224,6 @@
                 "B96E368FC17CD0B0"
             ],
             [
-                "kmb",
-                "658F28C339443C17"
-            ],
-            [
                 "gmb",
                 "20000872"
             ],
@@ -636012,10 +635236,6 @@
             [
                 "ctb",
                 "002864"
-            ],
-            [
-                "kmb",
-                "658F28C339443C17"
             ],
             [
                 "kmb",
@@ -639014,10 +638234,6 @@
             [
                 "lightRail",
                 "LR160"
-            ],
-            [
-                "ctb",
-                "003257"
             ]
         ],
         "20001403": [
@@ -653280,6 +652496,10 @@
             [
                 "mtr",
                 "TUM"
+            ],
+            [
+                "ctb",
+                "003361"
             ]
         ],
         "20011946": [
@@ -670495,10 +669715,6 @@
             ],
             [
                 "kmb",
-                "A8DC6F85E7043234"
-            ],
-            [
-                "kmb",
                 "E45E7DB1786B6324"
             ]
         ],
@@ -670642,10 +669858,6 @@
             [
                 "kmb",
                 "A7FCAD9C2AF7F468"
-            ],
-            [
-                "kmb",
-                "A8DC6F85E7043234"
             ],
             [
                 "kmb",
@@ -681692,10 +680904,6 @@
             [
                 "mtr",
                 "WAC"
-            ],
-            [
-                "kmb",
-                "6DED9BB3FAD04626"
             ]
         ],
         "2643152EC74E1168": [
@@ -683954,12 +683162,12 @@
                 "B4F3F0D547580CE2"
             ],
             [
-                "gmb",
-                "20014883"
-            ],
-            [
                 "ctb",
                 "002435"
+            ],
+            [
+                "gmb",
+                "20014883"
             ],
             [
                 "gmb",
@@ -698458,6 +697666,10 @@
             [
                 "kmb",
                 "F2EDDDB17B1EA974"
+            ],
+            [
+                "kmb",
+                "A02CB1283981A937"
             ]
         ],
         "48E5A1EED91712EE": [
@@ -699476,12 +698688,6 @@
                 "A3658E938F378588"
             ]
         ],
-        "4B792EF191200C0D": [
-            [
-                "kmb",
-                "9774D8AAAD859409"
-            ]
-        ],
         "4B95B1DBC152E5EB": [
             [
                 "kmb",
@@ -700057,10 +699263,6 @@
             ]
         ],
         "4CF25CB2C36E36F0": [
-            [
-                "ctb",
-                "003265"
-            ],
             [
                 "kmb",
                 "692B63F1A1F42D8C"
@@ -705916,6 +705118,10 @@
             [
                 "kmb",
                 "708870108A511AF7"
+            ],
+            [
+                "kmb",
+                "A02CB1283981A937"
             ],
             [
                 "kmb",
@@ -712182,36 +711388,6 @@
                 "003708"
             ]
         ],
-        "658F28C339443C17": [
-            [
-                "ctb",
-                "002864"
-            ],
-            [
-                "kmb",
-                "1C7C526A52EF9171"
-            ],
-            [
-                "gmb",
-                "20000872"
-            ],
-            [
-                "kmb",
-                "6E4C75B59DEF3D89"
-            ],
-            [
-                "kmb",
-                "B96E368FC17CD0B0"
-            ],
-            [
-                "ctb",
-                "002860"
-            ],
-            [
-                "gmb",
-                "20000868"
-            ]
-        ],
         "659365A8AB2B98E9": [
             [
                 "ctb",
@@ -713660,10 +712836,6 @@
         ],
         "692B63F1A1F42D8C": [
             [
-                "ctb",
-                "003265"
-            ],
-            [
                 "kmb",
                 "4CF25CB2C36E36F0"
             ],
@@ -713694,10 +712866,6 @@
             [
                 "kmb",
                 "1B5E6822783B914B"
-            ],
-            [
-                "kmb",
-                "6DED9BB3FAD04626"
             ],
             [
                 "kmb",
@@ -715507,27 +714675,11 @@
         "6DED9BB3FAD04626": [
             [
                 "kmb",
-                "048A87496B30B946"
-            ],
-            [
-                "kmb",
                 "164F83410B45C24B"
             ],
             [
                 "kmb",
-                "1B5E6822783B914B"
-            ],
-            [
-                "kmb",
-                "693C1DEE3AEEEE51"
-            ],
-            [
-                "kmb",
                 "A0424645102B1D9C"
-            ],
-            [
-                "kmb",
-                "B3C1A7541DDBB708"
             ],
             [
                 "kmb",
@@ -715546,84 +714698,8 @@
                 "WAC"
             ],
             [
-                "kmb",
-                "008DB70ED59FEBCD"
-            ],
-            [
                 "ctb",
                 "002446"
-            ],
-            [
-                "ctb",
-                "002431"
-            ],
-            [
-                "gmb",
-                "20000052"
-            ],
-            [
-                "kmb",
-                "16CE9E8D17681839"
-            ],
-            [
-                "kmb",
-                "2641DD1F88AF7A01"
-            ],
-            [
-                "kmb",
-                "963B3D16A641736E"
-            ],
-            [
-                "kmb",
-                "9DA98A5E3914E2E3"
-            ],
-            [
-                "kmb",
-                "C88DEC0AF0D1102B"
-            ],
-            [
-                "ctb",
-                "002432"
-            ],
-            [
-                "kmb",
-                "B30799FB3732222B"
-            ],
-            [
-                "kmb",
-                "C63076B1999BEBD7"
-            ],
-            [
-                "kmb",
-                "D15281453EE5E0B4"
-            ],
-            [
-                "kmb",
-                "D5A646B379EFFD63"
-            ],
-            [
-                "ctb",
-                "002445"
-            ],
-            [
-                "kmb",
-                "68139B105CBE1812"
-            ],
-            [
-                "kmb",
-                "30BF9D28A0DB0551"
-            ],
-            [
-                "kmb",
-                "B603EBE7441D0A64"
-            ],
-            [
-                "kmb",
-                "C3D2F84C0F0FF415"
-            ],
-            [
-                "kmb",
-                "CC1A19B90FFC1703"
             ]
         ],
         "6DF1AF2871D4B7D9": [
@@ -715866,10 +714942,6 @@
             [
                 "gmb",
                 "20000868"
-            ],
-            [
-                "kmb",
-                "658F28C339443C17"
             ]
         ],
         "6E5B15E36D4974D6": [
@@ -724875,10 +723947,6 @@
             ],
             [
                 "kmb",
-                "A8DC6F85E7043234"
-            ],
-            [
-                "kmb",
                 "E45E7DB1786B6324"
             ]
         ],
@@ -730156,6 +729224,24 @@
                 "737E4D696E371271"
             ]
         ],
+        "90C2A33012A6F44E": [
+            [
+                "ctb",
+                "001256"
+            ],
+            [
+                "gmb",
+                "20000314"
+            ],
+            [
+                "kmb",
+                "97610D724858CEC0"
+            ],
+            [
+                "kmb",
+                "B6C64CB51157F680"
+            ]
+        ],
         "90C3A9DB72F244DE": [
             [
                 "ctb",
@@ -732480,16 +731566,6 @@
                 "84ECCB274C4677E8"
             ]
         ],
-        "95A40BF00DBAB2B8": [
-            [
-                "ctb",
-                "003302"
-            ],
-            [
-                "kmb",
-                "1864222D8939BD69"
-            ]
-        ],
         "95BC0F9FBDCCC62B": [
             [
                 "kmb",
@@ -732764,10 +731840,6 @@
             [
                 "mtr",
                 "WAC"
-            ],
-            [
-                "kmb",
-                "6DED9BB3FAD04626"
             ]
         ],
         "96442B84082D4DF5": [
@@ -733269,6 +732341,10 @@
             ],
             [
                 "kmb",
+                "90C2A33012A6F44E"
+            ],
+            [
+                "kmb",
                 "B6C64CB51157F680"
             ]
         ],
@@ -733290,12 +732366,6 @@
             [
                 "kmb",
                 "F4C9FD2549C6DD80"
-            ]
-        ],
-        "9774D8AAAD859409": [
-            [
-                "kmb",
-                "4B792EF191200C0D"
             ]
         ],
         "97A265C9E6F9AA61": [
@@ -735586,10 +734656,6 @@
             [
                 "mtr",
                 "WAC"
-            ],
-            [
-                "kmb",
-                "6DED9BB3FAD04626"
             ]
         ],
         "9DA9C859E574B8B4": [
@@ -736766,6 +735832,48 @@
                 "LR560"
             ]
         ],
+        "A02CB1283981A937": [
+            [
+                "kmb",
+                "0523E42BFCC14E7D"
+            ],
+            [
+                "kmb",
+                "5823104B79279940"
+            ],
+            [
+                "kmb",
+                "BE510EB6544BA616"
+            ],
+            [
+                "kmb",
+                "E0908A8C2459FA0F"
+            ],
+            [
+                "ctb",
+                "003598"
+            ],
+            [
+                "kmb",
+                "1947D8C8C82DF750"
+            ],
+            [
+                "kmb",
+                "48DD17194BE645B3"
+            ],
+            [
+                "kmb",
+                "AA1572E26F6BCA34"
+            ],
+            [
+                "kmb",
+                "D580682442940BB2"
+            ],
+            [
+                "kmb",
+                "F2EDDDB17B1EA974"
+            ]
+        ],
         "A0424645102B1D9C": [
             [
                 "ctb",
@@ -737038,12 +736146,6 @@
             [
                 "kmb",
                 "DA9490C24D6E6026"
-            ]
-        ],
-        "A0E2F1B6E155C92F": [
-            [
-                "kmb",
-                "A8DC6F85E7043234"
             ]
         ],
         "A0E544B7B849C7CC": [
@@ -737813,10 +736915,6 @@
             ],
             [
                 "kmb",
-                "A8DC6F85E7043234"
-            ],
-            [
-                "kmb",
                 "E45E7DB1786B6324"
             ]
         ],
@@ -738234,10 +737332,6 @@
             [
                 "kmb",
                 "A7FCAD9C2AF7F468"
-            ],
-            [
-                "kmb",
-                "A8DC6F85E7043234"
             ],
             [
                 "kmb",
@@ -740574,36 +739668,6 @@
                 "28A55D04DC72B1EA"
             ]
         ],
-        "A8DC6F85E7043234": [
-            [
-                "kmb",
-                "A0E2F1B6E155C92F"
-            ],
-            [
-                "kmb",
-                "E45E7DB1786B6324"
-            ],
-            [
-                "kmb",
-                "716E50EBD1CD72B4"
-            ],
-            [
-                "kmb",
-                "83D9B6BE39530EEF"
-            ],
-            [
-                "kmb",
-                "A39682B5A68D668F"
-            ],
-            [
-                "gmb",
-                "20016746"
-            ],
-            [
-                "gmb",
-                "20016753"
-            ]
-        ],
         "A8E63F70F386C05A": [
             [
                 "ctb",
@@ -741264,6 +740328,10 @@
             [
                 "kmb",
                 "F2EDDDB17B1EA974"
+            ],
+            [
+                "kmb",
+                "A02CB1283981A937"
             ]
         ],
         "AA239AD010294414": [
@@ -745116,10 +744184,6 @@
                 "693C1DEE3AEEEE51"
             ],
             [
-                "kmb",
-                "6DED9BB3FAD04626"
-            ],
-            [
                 "mtr",
                 "WAC"
             ],
@@ -746156,6 +745220,10 @@
             [
                 "gmb",
                 "20000314"
+            ],
+            [
+                "kmb",
+                "90C2A33012A6F44E"
             ],
             [
                 "kmb",
@@ -747412,10 +746480,6 @@
             [
                 "gmb",
                 "20000872"
-            ],
-            [
-                "kmb",
-                "658F28C339443C17"
             ],
             [
                 "ctb",
@@ -749364,6 +748428,10 @@
             [
                 "kmb",
                 "5823104B79279940"
+            ],
+            [
+                "kmb",
+                "A02CB1283981A937"
             ],
             [
                 "kmb",
@@ -753840,10 +752908,6 @@
             [
                 "mtr",
                 "WAC"
-            ],
-            [
-                "kmb",
-                "6DED9BB3FAD04626"
             ]
         ],
         "C88E34E485B43EFB": [
@@ -759198,6 +758262,10 @@
             [
                 "kmb",
                 "F2EDDDB17B1EA974"
+            ],
+            [
+                "kmb",
+                "A02CB1283981A937"
             ]
         ],
         "D585080E071B999E": [
@@ -762124,6 +761192,10 @@
             [
                 "mtr",
                 "TUM"
+            ],
+            [
+                "ctb",
+                "003361"
             ]
         ],
         "DBEA3F848C7981F2": [
@@ -763784,6 +762856,10 @@
             [
                 "kmb",
                 "5823104B79279940"
+            ],
+            [
+                "kmb",
+                "A02CB1283981A937"
             ],
             [
                 "kmb",
@@ -765498,10 +764574,6 @@
             [
                 "kmb",
                 "A7FCAD9C2AF7F468"
-            ],
-            [
-                "kmb",
-                "A8DC6F85E7043234"
             ],
             [
                 "kmb",
@@ -771412,6 +770484,10 @@
             [
                 "kmb",
                 "E0908A8C2459FA0F"
+            ],
+            [
+                "kmb",
+                "A02CB1283981A937"
             ]
         ],
         "F2F74DC6ADD35CFF": [
@@ -771452,10 +770528,6 @@
             [
                 "lightRail",
                 "LR160"
-            ],
-            [
-                "ctb",
-                "003257"
             ]
         ],
         "F31B9B0CD79FCC8F": [
@@ -785334,10 +784406,6 @@
             [
                 "lightRail",
                 "LR160"
-            ],
-            [
-                "ctb",
-                "003257"
             ]
         ],
         "K58-U120": [
@@ -789891,10 +788959,6 @@
         "LR160": [
             [
                 "ctb",
-                "003257"
-            ],
-            [
-                "ctb",
                 "003266"
             ],
             [
@@ -791938,6 +791002,10 @@
             [
                 "kmb",
                 "0678C85600B1A019"
+            ],
+            [
+                "ctb",
+                "003361"
             ]
         ],
         "TWH": [

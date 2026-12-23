@@ -96287,11 +96287,11 @@
                     "9170FC8FFFD12204",
                     "D2C1DACCC74B69C5",
                     "EBE1766B508217AF",
-                    "EE775A73D626A46E",
-                    "D417A444017171C6",
+                    "4594DE819A18CA80",
+                    "64ECC536B1725CBE",
                     "D876A83244ECB838",
-                    "9170FC8FFFD12204",
-                    "D2C1DACCC74B69C5",
+                    "F118B7D39DA9A9C3",
+                    "945D74B7F76C0FAD",
                     "11B894BF379B1BFC",
                     "DE9F24A5FF5A89E9"
                 ]
@@ -96370,11 +96370,11 @@
             "stops": {
                 "kmb": [
                     "EBE1766B508217AF",
-                    "EE775A73D626A46E",
-                    "D417A444017171C6",
+                    "4594DE819A18CA80",
+                    "64ECC536B1725CBE",
                     "D876A83244ECB838",
-                    "9170FC8FFFD12204",
-                    "D2C1DACCC74B69C5",
+                    "F118B7D39DA9A9C3",
+                    "945D74B7F76C0FAD",
                     "11B894BF379B1BFC",
                     "DE9F24A5FF5A89E9"
                 ]
@@ -405036,6 +405036,60 @@
                 ]
             }
         },
+        "N243+1+TSING YI STATION+CHEUNG CHING (CIRCULAR)": {
+            "bound": {
+                "kmb": "O"
+            },
+            "co": [
+                "kmb"
+            ],
+            "dest": {
+                "en": "CHEUNG CHING (CIRCULAR)",
+                "zh": "\u9577\u9752(\u5faa\u74b0\u7dda)"
+            },
+            "fares": null,
+            "faresHoliday": null,
+            "freq": null,
+            "gtfsId": null,
+            "jt": null,
+            "nlbId": null,
+            "orig": {
+                "en": "TSING YI STATION",
+                "zh": "\u9752\u8863\u7ad9"
+            },
+            "route": "N243",
+            "seq": 25,
+            "serviceType": "1",
+            "stops": {
+                "kmb": [
+                    "A7FCAD9C2AF7F468",
+                    "AFC36FC71B4E124E",
+                    "A2BE47AFF20CD4F6",
+                    "CC6B75E6D60B4C57",
+                    "79842A7E2FC0844F",
+                    "4E870B220826BEE0",
+                    "5AD2A4D21C226335",
+                    "A454170B2B59B587",
+                    "D6E7412666B1175B",
+                    "AB87BD2749FFEACA",
+                    "43398296F1D1BD48",
+                    "65D1B50CC2E45985",
+                    "67F3E54FF145BA65",
+                    "F93448A5F1168FB1",
+                    "DFB7FD5832A4BA4E",
+                    "0F60AAE48C3B22EE",
+                    "1A37A52F97A04C81",
+                    "5B5107DB7CE969DE",
+                    "333E9F98EEB84849",
+                    "B085DDE8E381E370",
+                    "59B81980AC8F7878",
+                    "143D7489C808BD46",
+                    "F4FC91D18962C4D0",
+                    "624D05A1E7A5A045",
+                    "A7FCAD9C2AF7F468"
+                ]
+            }
+        },
         "N252+1+MEI FOO+TUEN MUN (SAM SHING ESTATE)": {
             "bound": {
                 "kmb": "O"
@@ -410493,6 +410547,56 @@
                     "D1F2F468672FB541",
                     "BA2B81A1A81DB398",
                     "B63202433AD89E92"
+                ]
+            }
+        },
+        "N43+1+TSUEN WAN STATION+TSING YI (CHEUNG WANG ESTATE)": {
+            "bound": {
+                "kmb": "O"
+            },
+            "co": [
+                "kmb"
+            ],
+            "dest": {
+                "en": "TSING YI (CHEUNG WANG ESTATE)",
+                "zh": "\u9752\u8863(\u9577\u5b8f\u90a8)"
+            },
+            "fares": null,
+            "faresHoliday": null,
+            "freq": null,
+            "gtfsId": null,
+            "jt": null,
+            "nlbId": null,
+            "orig": {
+                "en": "TSUEN WAN STATION",
+                "zh": "\u8343\u7063\u7ad9"
+            },
+            "route": "N43",
+            "seq": 21,
+            "serviceType": "1",
+            "stops": {
+                "kmb": [
+                    "520D0D5DB7FAB41C",
+                    "92A8281D80524F78",
+                    "CDEB07C7C0841D5B",
+                    "F9F75324B8F1D7E3",
+                    "FE90421D0B82E691",
+                    "F9F4E00007242BED",
+                    "4E870B220826BEE0",
+                    "5AD2A4D21C226335",
+                    "A454170B2B59B587",
+                    "D6E7412666B1175B",
+                    "21A1859E80CD542A",
+                    "6DF1AF2871D4B7D9",
+                    "5B5107DB7CE969DE",
+                    "333E9F98EEB84849",
+                    "196A1E44C305C174",
+                    "BDE0F1679E1C8ABF",
+                    "13458794A52910B0",
+                    "3F13933D0157CFCF",
+                    "A2BE47AFF20CD4F6",
+                    "CC6B75E6D60B4C57",
+                    "79842A7E2FC0844F"
                 ]
             }
         },
@@ -459824,7 +459928,7 @@
                 "lng": 114.201394
             },
             "name": {
-                "en": "DIAMOND HILL STATION, PLAZA HOLLYWOOOD",
+                "en": "DIAMOND HILL STATION, PLAZA HOLLYWOOD",
                 "zh": "\u947d\u77f3\u5c71\u7ad9 \u8377\u91cc\u6d3b\u5ee3\u5834"
             }
         },
@@ -460054,7 +460158,7 @@
                 "lng": 114.201593
             },
             "name": {
-                "en": "DIAMOND HILL STATION, PLAZA HOLLYWOOOD",
+                "en": "DIAMOND HILL STATION, PLAZA HOLLYWOOD",
                 "zh": "\u947d\u77f3\u5c71\u7ad9 \u8377\u91cc\u6d3b\u5ee3\u5834"
             }
         },
@@ -461924,7 +462028,7 @@
                 "lng": 114.201502
             },
             "name": {
-                "en": "DIAMOND HILL STATION, PLAZA HOLLYWOOOD",
+                "en": "DIAMOND HILL STATION, PLAZA HOLLYWOOD",
                 "zh": "\u947d\u77f3\u5c71\u7ad9 \u8377\u91cc\u6d3b\u5ee3\u5834"
             }
         },
@@ -527160,8 +527264,8 @@
         },
         "4594DE819A18CA80": {
             "location": {
-                "lat": 22.054778,
-                "lng": 114.131439
+                "lat": 22.505236,
+                "lng": 114.131505
             },
             "name": {
                 "en": "TIN YEE HOUSE TIN PING ESTATE",
@@ -531074,8 +531178,8 @@
                 "lng": 114.20155
             },
             "name": {
-                "en": "DIAMOND HILL STATION BUS TERMINUS",
-                "zh": "\u947d\u77f3\u5c71\u7ad9\u5df4\u58eb\u7e3d\u7ad9"
+                "en": "DIAMOND HILL STATION, PLAZA HOLLYWOOD",
+                "zh": "\u947d\u77f3\u5c71\u7ad9 \u8377\u91cc\u6d3b\u5ee3\u5834"
             }
         },
         "5396072459507B7F": {
@@ -538804,7 +538908,7 @@
                 "lng": 114.201718
             },
             "name": {
-                "en": "DIAMOND HILL STATION, PLAZA HOLLYWOOOD",
+                "en": "DIAMOND HILL STATION, PLAZA HOLLYWOOD",
                 "zh": "\u947d\u77f3\u5c71\u7ad9 \u8377\u91cc\u6d3b\u5ee3\u5834"
             }
         },
@@ -541874,7 +541978,7 @@
                 "lng": 114.201383
             },
             "name": {
-                "en": "DIAMOND HILL STATION, PLAZA HOLLYWOOOD",
+                "en": "DIAMOND HILL STATION, PLAZA HOLLYWOOD",
                 "zh": "\u947d\u77f3\u5c71\u7ad9 \u8377\u91cc\u6d3b\u5ee3\u5834"
             }
         },
@@ -562954,7 +563058,7 @@
                 "lng": 114.201635
             },
             "name": {
-                "en": "DIAMOND HILL STATION, PLAZA HOLLYWOOOD",
+                "en": "DIAMOND HILL STATION, PLAZA HOLLYWOOD",
                 "zh": "\u947d\u77f3\u5c71\u7ad9 \u8377\u91cc\u6d3b\u5ee3\u5834"
             }
         },
@@ -565904,7 +566008,7 @@
                 "lng": 114.201502
             },
             "name": {
-                "en": "DIAMOND HILL STATION, PLAZA HOLLYWOOOD",
+                "en": "DIAMOND HILL STATION, PLAZA HOLLYWOOD",
                 "zh": "\u947d\u77f3\u5c71\u7ad9 \u8377\u91cc\u6d3b\u5ee3\u5834"
             }
         },
@@ -573634,7 +573738,7 @@
                 "lng": 114.201671
             },
             "name": {
-                "en": "DIAMOND HILL STATION, PLAZA HOLLYWOOOD",
+                "en": "DIAMOND HILL STATION, PLAZA HOLLYWOOD",
                 "zh": "\u947d\u77f3\u5c71\u7ad9 \u8377\u91cc\u6d3b\u5ee3\u5834"
             }
         },
@@ -609955,10 +610059,6 @@
         "003138": [
             [
                 "kmb",
-                "B085DDE8E381E370"
-            ],
-            [
-                "kmb",
                 "CA60760D2303E6D0"
             ]
         ],
@@ -615931,6 +616031,10 @@
             ],
             [
                 "kmb",
+                "4594DE819A18CA80"
+            ],
+            [
+                "kmb",
                 "EE775A73D626A46E"
             ]
         ],
@@ -616724,6 +616828,10 @@
             [
                 "gmb",
                 "20007293"
+            ],
+            [
+                "kmb",
+                "64ECC536B1725CBE"
             ],
             [
                 "kmb",
@@ -649781,6 +649889,10 @@
             ],
             [
                 "kmb",
+                "64ECC536B1725CBE"
+            ],
+            [
+                "kmb",
                 "D417A444017171C6"
             ]
         ],
@@ -655296,6 +655408,10 @@
             [
                 "ctb",
                 "003719"
+            ],
+            [
+                "kmb",
+                "4594DE819A18CA80"
             ],
             [
                 "kmb",
@@ -669056,6 +669172,10 @@
             [
                 "kmb",
                 "B7039F29C48A3CC2"
+            ],
+            [
+                "kmb",
+                "FE90421D0B82E691"
             ]
         ],
         "20015970": [
@@ -698496,6 +698616,20 @@
             [
                 "gmb",
                 "20014301"
+            ]
+        ],
+        "4594DE819A18CA80": [
+            [
+                "ctb",
+                "003719"
+            ],
+            [
+                "gmb",
+                "20012124"
+            ],
+            [
+                "kmb",
+                "EE775A73D626A46E"
             ]
         ],
         "459BE083B86A8337": [
@@ -733454,32 +733588,6 @@
                 "26A1D2969A15C3AF"
             ]
         ],
-        "945D74B7F76C0FAD": [
-            [
-                "ctb",
-                "003719"
-            ],
-            [
-                "gmb",
-                "20012124"
-            ],
-            [
-                "gmb",
-                "20012127"
-            ],
-            [
-                "kmb",
-                "D2C1DACCC74B69C5"
-            ],
-            [
-                "kmb",
-                "EE775A73D626A46E"
-            ],
-            [
-                "ctb",
-                "003765"
-            ]
-        ],
         "946516353F8828E9": [
             [
                 "ctb",
@@ -745411,10 +745519,6 @@
             ]
         ],
         "B085DDE8E381E370": [
-            [
-                "ctb",
-                "003138"
-            ],
             [
                 "gmb",
                 "20001746"
@@ -760196,6 +760300,10 @@
             [
                 "gmb",
                 "20007293"
+            ],
+            [
+                "kmb",
+                "64ECC536B1725CBE"
             ]
         ],
         "D424B5C4A9386481": [
@@ -764858,12 +764966,6 @@
             [
                 "lrtfeeder",
                 "K58-D120"
-            ]
-        ],
-        "DF0C4F9561000773": [
-            [
-                "kmb",
-                "EBE1766B508217AF"
             ]
         ],
         "DF0F8F9667BADA6A": [
@@ -769858,10 +769960,6 @@
             [
                 "kmb",
                 "4442A9A5E7FABAB8"
-            ],
-            [
-                "kmb",
-                "DF0C4F9561000773"
             ]
         ],
         "EBE72869FC78A62D": [
@@ -771260,6 +771358,10 @@
             [
                 "gmb",
                 "20012124"
+            ],
+            [
+                "kmb",
+                "4594DE819A18CA80"
             ]
         ],
         "EE81A30BE4BDC8AC": [
@@ -778660,6 +778762,10 @@
             [
                 "kmb",
                 "81BBDC83713D1C2F"
+            ],
+            [
+                "gmb",
+                "20015943"
             ]
         ],
         "FEA41B63452C8EED": [

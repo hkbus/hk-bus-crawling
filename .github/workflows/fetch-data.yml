@@ -83,6 +83,7 @@ jobs:
           python ./crawling/mergeStopList.py
           python ./crawling/routeCompare.py
           python ./crawling/mtrExits.py
+          python ./crawling/mtrFares.py
 
       - name: Update MD5
         shell: bash
@@ -111,6 +112,7 @@ jobs:
             ROUTE_BUS.xml
             route-ts/
             exits.mtr.json
+            fares.mtr.json
             stationIds.mtr.json
             0versions.json
       - name: Update MD5
@@ -132,6 +134,7 @@ jobs:
           routeFareList.alpha.md5  \
           CNAME \
           exits.mtr.json \
+          fares.mtr.json \
           stationIds.mtr.json \
           0versions.json \
           build/

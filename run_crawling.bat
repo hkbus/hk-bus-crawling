@@ -7,6 +7,7 @@ python ./crawling/nlb.py pause
 python ./crawling/lrtfeeder.py pause
 python ./crawling/lightRail.py pause
 python ./crawling/mtr.py pause
+python ./crawling/mtrFares.py pause
 python ./crawling/parseJourneyTime.py pause
 python ./crawling/parseGtfs.py pause
 python ./crawling/parseGtfsEn.py pause

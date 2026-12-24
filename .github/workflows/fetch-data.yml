@@ -113,6 +113,8 @@ jobs:
             route-ts/
             exits.mtr.json
             fares.mtr.json
+            fares.ael.json
+            fares.lightRail.json
             0versions.json
       - name: Update MD5
         run: |
@@ -134,6 +136,8 @@ jobs:
           CNAME \
           exits.mtr.json \
           fares.mtr.json \
+          fares.ael.json \
+          fares.lightRail.json \
           0versions.json \
           build/
       - name: cp route-ts into deployment folder

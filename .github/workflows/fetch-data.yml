@@ -91,6 +91,12 @@ jobs:
           md5sum routeFareList.min.json | cut -f1 -d ' ' | tr -d $'\n' > routeFareList.md5
           md5sum routeFareList.alpha.min.json | cut -f1 -d ' ' | tr -d $'\n' > routeFareList.alpha.md5
 
+      - name: Update DB timestamp
+        shell: bash
+        run: |
+          date -u +"%Y-%m-%dT%H:%M:%SZ" | tr -d $'\n' > routeFareList.updatedAt
+          cp routeFareList.updatedAt routeFareList.alpha.updatedAt
+
       - name: Archive crawling outputs
         uses: actions/upload-artifact@v7
         if: always()
@@ -131,6 +137,8 @@ jobs:
           routeFareList.alpha.min.json \
           routeFareList.md5 \
           routeFareList.alpha.md5  \
+          routeFareList.updatedAt \
+          routeFareList.alpha.updatedAt \
           CNAME \
           exits.mtr.json \
           fares.mtr.json \

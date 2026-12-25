@@ -175408,114 +175408,6 @@
                 ]
             }
         },
-        "49+1+CHING FU COURT+TSEUNG KWAN O INDUSTRIAL ESTATE": {
-            "bound": {
-                "kmb": "O"
-            },
-            "co": [
-                "kmb"
-            ],
-            "dest": {
-                "en": "TSEUNG KWAN O INDUSTRIAL ESTATE",
-                "zh": "\u5c07\u8ecd\u6fb3\u5de5\u696d\u90a8"
-            },
-            "fares": [
-                "14.7",
-                "14.7",
-                "14.7",
-                "14.7",
-                "14.7",
-                "14.7",
-                "14.7",
-                "14.7",
-                "14.7",
-                "14.7",
-                "14.7",
-                "14.7",
-                "14.7",
-                "14.7",
-                "14.7",
-                "10.3",
-                "10.3",
-                "10.3",
-                "10.3",
-                "10.3",
-                "10.3",
-                "8.2",
-                "8.2",
-                "8.2",
-                "8.2",
-                "5.8",
-                "5.8",
-                "5.8",
-                "5.8",
-                "5.8",
-                "5.8",
-                "5.8",
-                "5.8",
-                "5.8",
-                "5.8",
-                "5.8"
-            ],
-            "faresHoliday": null,
-            "freq": {
-                "287": {
-                    "0700": null,
-                    "0730": null
-                }
-            },
-            "gtfsId": "1000412",
-            "jt": "79",
-            "nlbId": null,
-            "orig": {
-                "en": "CHING FU COURT",
-                "zh": "\u9752\u5bcc\u82d1"
-            },
-            "route": "49",
-            "seq": 37,
-            "serviceType": "1",
-            "stops": {
-                "kmb": [
-                    "07F45B3B36DFDDAE",
-                    "196A1E44C305C174",
-                    "BDE0F1679E1C8ABF",
-                    "13458794A52910B0",
-                    "67DFAB691BECE339",
-                    "6D016EBFA090D535",
-                    "04D3244DD2B38746",
-                    "59B81980AC8F7878",
-                    "3D1F700E1D244C5A",
-                    "42AC6356E7A6D159",
-                    "8D7CB6C3D48258D6",
-                    "79842A7E2FC0844F",
-                    "FF5CF18C5510B901",
-                    "7E50BA0974C3B983",
-                    "28725EBEC5C8EC40",
-                    "6085C420AB7E6FF9",
-                    "4C49804674904130",
-                    "8864CF7D3E4B1EF6",
-                    "AA97FFC49AE957A5",
-                    "BE27F066CF40DF7D",
-                    "07521BB848913F74",
-                    "5D8FCEF2915882FD",
-                    "C2605DED84199B84",
-                    "BF8E440F5584D39D",
-                    "8A928A173E67CD96",
-                    "97D1981DE7ECBCE7",
-                    "DF7F22DF4F8A9D11",
-                    "7613538D58A9C452",
-                    "F9853D9712072CCB",
-                    "D32019CB6290C2EF",
-                    "4E7C1C7F6D191BCB",
-                    "815BC43527FD9247",
-                    "B3F2EC8E42FA3184",
-                    "2307DECBF51E9D7F",
-                    "13B87ED5725EE00D",
-                    "4A195F954ACD67C5",
-                    "27EF80951F8ED49E"
-                ]
-            }
-        },
         "49+1+Shun Tin+Kowloon City Ferry (Circular)": {
             "bound": {
                 "gmb": "O"
@@ -175590,7 +175482,7 @@
                 ]
             }
         },
-        "49+1+TSEUNG KWAN O INDUSTRIAL ESTATE+CHING FU COURT": {
+        "49+1+TSEUNG KWAN O INDUSTRIAL ESTATE+TSING YI FERRY": {
             "bound": {
                 "kmb": "I"
             },
@@ -175598,8 +175490,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "CHING FU COURT",
-                "zh": "\u9752\u5bcc\u82d1"
+                "en": "TSING YI FERRY",
+                "zh": "\u9752\u8863\u78bc\u982d"
             },
             "fares": [
                 "14.7",
@@ -175697,6 +175589,114 @@
                     "0CFB814CB6C356C1",
                     "5B5107DB7CE969DE",
                     "56579F66F45EDD3F"
+                ]
+            }
+        },
+        "49+1+TSING YI FERRY+TSEUNG KWAN O INDUSTRIAL ESTATE": {
+            "bound": {
+                "kmb": "O"
+            },
+            "co": [
+                "kmb"
+            ],
+            "dest": {
+                "en": "TSEUNG KWAN O INDUSTRIAL ESTATE",
+                "zh": "\u5c07\u8ecd\u6fb3\u5de5\u696d\u90a8"
+            },
+            "fares": [
+                "14.7",
+                "14.7",
+                "14.7",
+                "14.7",
+                "14.7",
+                "14.7",
+                "14.7",
+                "14.7",
+                "14.7",
+                "14.7",
+                "14.7",
+                "14.7",
+                "14.7",
+                "14.7",
+                "14.7",
+                "10.3",
+                "10.3",
+                "10.3",
+                "10.3",
+                "10.3",
+                "10.3",
+                "8.2",
+                "8.2",
+                "8.2",
+                "8.2",
+                "5.8",
+                "5.8",
+                "5.8",
+                "5.8",
+                "5.8",
+                "5.8",
+                "5.8",
+                "5.8",
+                "5.8",
+                "5.8",
+                "5.8"
+            ],
+            "faresHoliday": null,
+            "freq": {
+                "287": {
+                    "0700": null,
+                    "0730": null
+                }
+            },
+            "gtfsId": "1000412",
+            "jt": "79",
+            "nlbId": null,
+            "orig": {
+                "en": "TSING YI FERRY",
+                "zh": "\u9752\u8863\u78bc\u982d"
+            },
+            "route": "49",
+            "seq": 37,
+            "serviceType": "1",
+            "stops": {
+                "kmb": [
+                    "07F45B3B36DFDDAE",
+                    "196A1E44C305C174",
+                    "BDE0F1679E1C8ABF",
+                    "13458794A52910B0",
+                    "67DFAB691BECE339",
+                    "6D016EBFA090D535",
+                    "04D3244DD2B38746",
+                    "59B81980AC8F7878",
+                    "3D1F700E1D244C5A",
+                    "42AC6356E7A6D159",
+                    "8D7CB6C3D48258D6",
+                    "79842A7E2FC0844F",
+                    "FF5CF18C5510B901",
+                    "7E50BA0974C3B983",
+                    "28725EBEC5C8EC40",
+                    "6085C420AB7E6FF9",
+                    "4C49804674904130",
+                    "8864CF7D3E4B1EF6",
+                    "AA97FFC49AE957A5",
+                    "BE27F066CF40DF7D",
+                    "07521BB848913F74",
+                    "5D8FCEF2915882FD",
+                    "C2605DED84199B84",
+                    "BF8E440F5584D39D",
+                    "8A928A173E67CD96",
+                    "97D1981DE7ECBCE7",
+                    "DF7F22DF4F8A9D11",
+                    "7613538D58A9C452",
+                    "F9853D9712072CCB",
+                    "D32019CB6290C2EF",
+                    "4E7C1C7F6D191BCB",
+                    "815BC43527FD9247",
+                    "B3F2EC8E42FA3184",
+                    "2307DECBF51E9D7F",
+                    "13B87ED5725EE00D",
+                    "4A195F954ACD67C5",
+                    "27EF80951F8ED49E"
                 ]
             }
         },
@@ -263922,31 +263922,18 @@
                 "en": "KWU TUNG NORTH (CIRCULAR)",
                 "zh": "\u53e4\u6d1e\u5317(\u5faa\u74b0\u7dda)"
             },
-            "fares": [
-                "4.9",
-                "4.9",
-                "4.9",
-                "4.9",
-                "4.9"
-            ],
+            "fares": null,
             "faresHoliday": null,
-            "freq": {
-                "319": {
-                    "0630": [
-                        "1930",
-                        "1800"
-                    ]
-                }
-            },
-            "gtfsId": "1000724",
-            "jt": "21",
+            "freq": null,
+            "gtfsId": null,
+            "jt": null,
             "nlbId": null,
             "orig": {
                 "en": "SHEUNG SHUI STATION",
                 "zh": "\u4e0a\u6c34\u7ad9"
             },
             "route": "76A",
-            "seq": 6,
+            "seq": 5,
             "serviceType": "1",
             "stops": {
                 "kmb": [
@@ -263954,7 +263941,6 @@
                     "F19EA5A24A38C94C",
                     "82949C393C421088",
                     "55E8DA01E30C4C44",
-                    "A5CCD492A487E458",
                     "D876A83244ECB838"
                 ]
             }
@@ -359862,6 +359848,70 @@
                 "kmb": [
                     "376B94FDBA371A25",
                     "9E42D981C59B5762",
+                    "E16B85415973C1A2",
+                    "C9A6689E84F83D1A"
+                ]
+            }
+        },
+        "B10+2+TSING YI STATION+HUANGGANG PORT": {
+            "bound": {
+                "kmb": "O"
+            },
+            "co": [
+                "kmb"
+            ],
+            "dest": {
+                "en": "HUANGGANG PORT",
+                "zh": "\u7687\u5d17\u53e3\u5cb8"
+            },
+            "fares": null,
+            "faresHoliday": null,
+            "freq": null,
+            "gtfsId": null,
+            "jt": null,
+            "nlbId": null,
+            "orig": {
+                "en": "TSING YI STATION",
+                "zh": "\u9752\u8863\u7ad9"
+            },
+            "route": "B10",
+            "seq": 3,
+            "serviceType": "2",
+            "stops": {
+                "kmb": [
+                    "9E42D981C59B5762",
+                    "E16B85415973C1A2",
+                    "C9A6689E84F83D1A"
+                ]
+            }
+        },
+        "B10+4+KWAI FONG (KWAI TSUI ESTATE)+HUANGGANG PORT": {
+            "bound": {
+                "kmb": "O"
+            },
+            "co": [
+                "kmb"
+            ],
+            "dest": {
+                "en": "HUANGGANG PORT",
+                "zh": "\u7687\u5d17\u53e3\u5cb8"
+            },
+            "fares": null,
+            "faresHoliday": null,
+            "freq": null,
+            "gtfsId": null,
+            "jt": null,
+            "nlbId": null,
+            "orig": {
+                "en": "KWAI FONG (KWAI TSUI ESTATE)",
+                "zh": "\u8475\u82b3(\u8475\u7fe0\u90a8)"
+            },
+            "route": "B10",
+            "seq": 3,
+            "serviceType": "4",
+            "stops": {
+                "kmb": [
+                    "376B94FDBA371A25",
                     "E16B85415973C1A2",
                     "C9A6689E84F83D1A"
                 ]
@@ -466793,6 +466843,16 @@
                 "zh": "\u6df1\u6c34\u57d7\u5317\u6cb3\u8857"
             }
         },
+        "1E2DFBC0B93C9D2A": {
+            "location": {
+                "lat": 22.50603,
+                "lng": 114.09511
+            },
+            "name": {
+                "en": "HEUNG TSZ ROAD",
+                "zh": "\u9109\u6893\u8def"
+            }
+        },
         "1E3A342DF7D5B8B5": {
             "location": {
                 "lat": 22.31259,
@@ -549703,6 +549763,16 @@
                 "zh": "\u656c\u696d\u8857"
             }
         },
+        "990E5EA9ABBE439D": {
+            "location": {
+                "lat": 22.50591,
+                "lng": 114.09692
+            },
+            "name": {
+                "en": "KWU TUNG NORTH BUS TERMINUS",
+                "zh": "\u53e4\u6d1e\u5317\u5df4\u58eb\u7e3d\u7ad9"
+            }
+        },
         "991E47DBD416B908": {
             "location": {
                 "lat": 22.30097,
@@ -553191,16 +553261,6 @@
             "name": {
                 "en": "MONG KOK STATION",
                 "zh": "\u65fa\u89d2\u7ad9"
-            }
-        },
-        "A5CCD492A487E458": {
-            "location": {
-                "lat": 22.50569,
-                "lng": 114.09842
-            },
-            "name": {
-                "en": "KWU TUNG NORTH",
-                "zh": "\u53e4\u6d1e\u5317"
             }
         },
         "A5DE9A3DBEC7127C": {
@@ -633141,6 +633201,12 @@
                 "001802"
             ]
         ],
+        "1E2DFBC0B93C9D2A": [
+            [
+                "kmb",
+                "55E8DA01E30C4C44"
+            ]
+        ],
         "1E3A342DF7D5B8B5": [
             [
                 "kmb",
@@ -691865,6 +691931,22 @@
             [
                 "gmb",
                 "20011983"
+            ],
+            [
+                "kmb",
+                "BC50F731DFC77A7F"
+            ],
+            [
+                "kmb",
+                "C9BF57C6B2F9BB92"
+            ],
+            [
+                "kmb",
+                "091B6BBD766C0181"
+            ],
+            [
+                "kmb",
+                "7EA4C557505395EF"
             ]
         ],
         "376C02CE16F597C9": [
@@ -723972,6 +724054,10 @@
             ],
             [
                 "kmb",
+                "376B94FDBA371A25"
+            ],
+            [
+                "kmb",
                 "716A72D0EAAC8738"
             ],
             [
@@ -735389,6 +735475,12 @@
             [
                 "kmb",
                 "99A3962003285776"
+            ]
+        ],
+        "990E5EA9ABBE439D": [
+            [
+                "gmb",
+                "20023866"
             ]
         ],
         "991E47DBD416B908": [
@@ -750522,6 +750614,10 @@
             ],
             [
                 "kmb",
+                "376B94FDBA371A25"
+            ],
+            [
+                "kmb",
                 "716A72D0EAAC8738"
             ],
             [
@@ -756039,6 +756135,10 @@
             [
                 "kmb",
                 "2AC908C8F703349B"
+            ],
+            [
+                "kmb",
+                "376B94FDBA371A25"
             ],
             [
                 "kmb",

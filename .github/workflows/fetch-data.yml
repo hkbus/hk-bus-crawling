@@ -115,6 +115,7 @@ jobs:
             fares.mtr.json
             fares.ael.json
             fares.lightRail.json
+            stationIds.mtr.json
             0versions.json
       - name: Update MD5
         run: |
@@ -138,6 +139,7 @@ jobs:
           fares.mtr.json \
           fares.ael.json \
           fares.lightRail.json \
+          stationIds.mtr.json \
           0versions.json \
           build/
       - name: cp route-ts into deployment folder

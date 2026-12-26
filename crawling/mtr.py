@@ -23,6 +23,7 @@ async def getRouteStop(co='mtr'):
 
   routeList = {}
   stopList = {}
+  stationIds = {}
 
   r = await emitRequest('https://opendata.mtr.com.hk/data/mtr_lines_and_stations.csv', a_client)
   r.encoding = 'utf-8'
@@ -32,6 +33,8 @@ async def getRouteStop(co='mtr'):
   for [route, bound, stopCode, stopId, chn, eng, seq] in routes:
     if route == "":
       continue
+    if stopId.strip():
+      stationIds.setdefault(route, {})[stopCode] = stopId.strip()
     if route + "_" + bound not in routeList:
       routeList[route + "_" + bound] = {
           "gtfsId": None,
@@ -74,6 +77,8 @@ async def getRouteStop(co='mtr'):
                             route['stops']) > 0])), ensure_ascii=False))
   with open('stopList.mtr.json', 'w', encoding='UTF-8') as f:
     f.write(json.dumps(stopList, ensure_ascii=False))
+  with open('stationIds.mtr.json', 'w', encoding='UTF-8') as f:
+    f.write(json.dumps(stationIds, ensure_ascii=False, sort_keys=True))
 
 if __name__ == '__main__':
   logging.basicConfig(level=logging.INFO)

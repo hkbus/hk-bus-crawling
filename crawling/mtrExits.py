@@ -45,20 +45,20 @@ def matchStationExits(results, stop):
   base = '港鐵' + stop['name_tc'] + '站-'
   for char in string.ascii_uppercase:
     if checkResult(
-        results,
-        [base + char + '進出口', base + char + '出口'],
-        stop,
-        char,
-        char in stop):
+            results,
+            [base + char + '進出口', base + char + '出口'],
+            stop,
+            char,
+            char in stop):
       matched = True
     for i in range(1, 10):
       exit_code = char + str(i)
       if checkResult(
-          results,
-          [base + exit_code + '進出口', base + exit_code + '出口'],
-          stop,
-          exit_code,
-          exit_code in stop):
+              results,
+              [base + exit_code + '進出口', base + exit_code + '出口'],
+              stop,
+              exit_code,
+              exit_code in stop):
         matched = True
   return matched
 
@@ -95,7 +95,8 @@ async def main():
         "User-Agent": ""  # python-httpx/0.25.2 is blocked
     })
     if not matchStationExits(r.json(), stop):
-      # Border stations (e.g. Lo Wu, Lok Ma Chau) are indexed with "出口" instead of "進出口"
+      # Border stations (e.g. Lo Wu, Lok Ma Chau) are indexed with "出口" instead
+      # of "進出口"
       q_fallback = '港鐵' + stop['name_tc'] + '站出口'
       r = await emitRequest("https://www.map.gov.hk/gs/api/v1.0.0/locationSearch?q=" + q_fallback, a_client, headers={
           "User-Agent": ""

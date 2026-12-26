@@ -80,8 +80,8 @@ async def getMtrFares():
       mtr_fare_by_id[(src, dst)] = float(row['OCT_ADT_FARE'])
 
     mtr_stations = sorted(
-        code for code, stop_id in mtr_code_to_id.items() if stop_id in mtr_fare_ids
-    )
+        code for code,
+        stop_id in mtr_code_to_id.items() if stop_id in mtr_fare_ids)
     write_upper_triangle_fares(
         'fares.mtr.json', mtr_stations, mtr_code_to_id, mtr_fare_by_id)
 
@@ -102,12 +102,13 @@ async def getMtrFares():
       ael_fare_by_id[(src, dst)] = float(row['OCT_ADT_FARE'])
 
     ael_stations = sorted(
-        code for code, stop_id in ael_code_to_id.items() if stop_id in ael_fare_ids
-    )
+        code for code,
+        stop_id in ael_code_to_id.items() if stop_id in ael_fare_ids)
     write_upper_triangle_fares(
         'fares.ael.json', ael_stations, ael_code_to_id, ael_fare_by_id)
 
-    # 3) Light Rail adult Octopus fares (keyed by LR<stop_id> matching stopList)
+    # 3) Light Rail adult Octopus fares (keyed by LR<stop_id> matching
+    # stopList)
     lr_resp = await emitRequest(LR_FARES_CSV_URL, a_client)
     lr_resp.encoding = 'utf-8-sig'
     lr_fare_by_id = {}

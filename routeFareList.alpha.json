@@ -175470,7 +175470,7 @@
                 "zh": "\u5c07\u8ecd\u6fb3\u5de5\u696d\u90a8"
             },
             "route": "49",
-            "seq": 34,
+            "seq": 33,
             "serviceType": "1",
             "stops": {
                 "kmb": [
@@ -175488,26 +175488,25 @@
                     "5BEC0CCDD7EE4A8C",
                     "70CD99F4D487740A",
                     "992F89F2265F8D8D",
-                    "B568727F49CD11A3",
+                    "A21BEB6F4E6D43E6",
+                    "1E71CBFE8560B0EF",
+                    "29ED2073D6C52B5A",
+                    "F90ED764C7A95649",
                     "190F209646059000",
                     "F053C0080D5D5B62",
                     "076E1E9D5874C41D",
                     "7B4FD0F182DCC294",
-                    "F9F4E00007242BED",
-                    "CA1C0FB0345F9675",
-                    "A2BE47AFF20CD4F6",
-                    "CC6B75E6D60B4C57",
-                    "79842A7E2FC0844F",
-                    "4E870B220826BEE0",
-                    "5AD2A4D21C226335",
-                    "A454170B2B59B587",
-                    "5BDACC01F1655F27",
-                    "7E97DE06FCADF324",
-                    "43398296F1D1BD48",
-                    "65D1B50CC2E45985",
-                    "67F3E54FF145BA65",
-                    "F93448A5F1168FB1",
-                    "DFB7FD5832A4BA4E"
+                    "6DF1AF2871D4B7D9",
+                    "5B5107DB7CE969DE",
+                    "2FAF68030407DC8F",
+                    "196A1E44C305C174",
+                    "BDE0F1679E1C8ABF",
+                    "13458794A52910B0",
+                    "67DFAB691BECE339",
+                    "6D016EBFA090D535",
+                    "04D3244DD2B38746",
+                    "59B81980AC8F7878",
+                    "C5074D083891BB43"
                 ]
             }
         },
@@ -264032,18 +264031,31 @@
                 "en": "KWU TUNG NORTH (CIRCULAR)",
                 "zh": "\u53e4\u6d1e\u5317(\u5faa\u74b0\u7dda)"
             },
-            "fares": null,
+            "fares": [
+                "4.9",
+                "4.9",
+                "4.9",
+                "4.9",
+                "4.9"
+            ],
             "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
+            "freq": {
+                "319": {
+                    "0630": [
+                        "1930",
+                        "1800"
+                    ]
+                }
+            },
+            "gtfsId": "1000724",
+            "jt": "21",
             "nlbId": null,
             "orig": {
                 "en": "SHEUNG SHUI STATION",
                 "zh": "\u4e0a\u6c34\u7ad9"
             },
             "route": "76A",
-            "seq": 5,
+            "seq": 6,
             "serviceType": "1",
             "stops": {
                 "kmb": [
@@ -264051,6 +264063,7 @@
                     "F19EA5A24A38C94C",
                     "82949C393C421088",
                     "55E8DA01E30C4C44",
+                    "990E5EA9ABBE439D",
                     "D876A83244ECB838"
                 ]
             }
@@ -264785,7 +264798,7 @@
                 ]
             }
         },
-        "77+1+FUNG WONG LENG ESTATE+SHEUNG SHUI (TAI PING)": {
+        "77+1+FUNG WONG LENG ESTATE+CHEUNG LUNG WAI ESTATE": {
             "bound": {
                 "kmb": "O"
             },
@@ -264793,8 +264806,8 @@
                 "kmb"
             ],
             "dest": {
-                "en": "SHEUNG SHUI (TAI PING)",
-                "zh": "\u4e0a\u6c34(\u592a\u5e73)"
+                "en": "CHEUNG LUNG WAI ESTATE",
+                "zh": "\u7965\u9f8d\u570d\u90a8"
             },
             "fares": [
                 "5.8",
@@ -264847,11 +264860,11 @@
                     "ADB9356BBF06F7C7",
                     "8E3F5AE0A97053F9",
                     "FF50570BA54BCA0B",
-                    "E86A26B1A389C290"
+                    "CF94083CB24CF4E5"
                 ]
             }
         },
-        "77+1+SHEUNG SHUI (TAI PING)+FUNG WONG LENG ESTATE": {
+        "77+1+NORTH DISTRICT HOSPITAL+FUNG WONG LENG ESTATE": {
             "bound": {
                 "kmb": "I"
             },
@@ -264890,15 +264903,15 @@
             "jt": "34",
             "nlbId": null,
             "orig": {
-                "en": "SHEUNG SHUI (TAI PING)",
-                "zh": "\u4e0a\u6c34(\u592a\u5e73)"
+                "en": "NORTH DISTRICT HOSPITAL",
+                "zh": "\u5317\u5340\u91ab\u9662"
             },
             "route": "77",
             "seq": 14,
             "serviceType": "1",
             "stops": {
                 "kmb": [
-                    "D97A36CE8D65B198",
+                    "1BA6858FEF337645",
                     "396DD38F2E41E117",
                     "98EBAB9468C80DD2",
                     "CA1317F5A0B8A8B2",
@@ -538382,6 +538395,16 @@
                 "zh": "\u5149\u8f1d\u570d"
             }
         },
+        "6BD4CDD2F4FAC10B": {
+            "location": {
+                "lat": 22.50591,
+                "lng": 114.09692
+            },
+            "name": {
+                "en": "KWU TUNG NORTH BUS TERMINUS",
+                "zh": "\u53e4\u6d1e\u5317\u5df4\u58eb\u7e3d\u7ad9"
+            }
+        },
         "6BD93B827893E41E": {
             "location": {
                 "lat": 22.42583,
@@ -567110,16 +567133,6 @@
             "name": {
                 "en": "MA ON SHAN SPORTS GROUND",
                 "zh": "\u99ac\u978d\u5c71\u904b\u52d5\u5834"
-            }
-        },
-        "D97A36CE8D65B198": {
-            "location": {
-                "lat": 22.49753,
-                "lng": 114.12522
-            },
-            "name": {
-                "en": "TAI PING BUS TERMINUS, NORTH DISTRICT HOSPITAL",
-                "zh": "\u592a\u5e73\u7e3d\u7ad9-\u5317\u5340\u91ab\u9662"
             }
         },
         "D9803113E5547E6A": {
@@ -610375,10 +610388,6 @@
         "003125": [
             [
                 "kmb",
-                "59B81980AC8F7878"
-            ],
-            [
-                "kmb",
                 "B0D304F9542AE3BF"
             ]
         ],
@@ -619148,10 +619157,6 @@
             [
                 "kmb",
                 "CC13DC33AE269FB1"
-            ],
-            [
-                "kmb",
-                "F9F4E00007242BED"
             ]
         ],
         "010D8E1BE34538EE": [
@@ -708816,10 +708821,6 @@
         ],
         "59B81980AC8F7878": [
             [
-                "ctb",
-                "003125"
-            ],
-            [
                 "gmb",
                 "20012808"
             ],
@@ -709618,6 +709619,10 @@
             [
                 "kmb",
                 "973EBE6A3543C701"
+            ],
+            [
+                "kmb",
+                "A1456D9E78A4CBE9"
             ],
             [
                 "kmb",
@@ -716710,6 +716715,16 @@
             [
                 "gmb",
                 "20015888"
+            ]
+        ],
+        "6BD4CDD2F4FAC10B": [
+            [
+                "gmb",
+                "20023866"
+            ],
+            [
+                "kmb",
+                "990E5EA9ABBE439D"
             ]
         ],
         "6BD93B827893E41E": [
@@ -735716,12 +735731,6 @@
                 "99A3962003285776"
             ]
         ],
-        "990E5EA9ABBE439D": [
-            [
-                "gmb",
-                "20023866"
-            ]
-        ],
         "991E47DBD416B908": [
             [
                 "kmb",
@@ -739312,6 +739321,10 @@
             [
                 "gmb",
                 "20012810"
+            ],
+            [
+                "kmb",
+                "5BDACC01F1655F27"
             ],
             [
                 "kmb",
@@ -777126,10 +777139,6 @@
             [
                 "ctb",
                 "003108"
-            ],
-            [
-                "kmb",
-                "00EC5193F83C6F76"
             ],
             [
                 "gmb",

@@ -168,6 +168,12 @@ def matchRoutes(co):
         # assume matching to be avg stop distance diff is lower than 100
         if bestMatch[1] < DIST_DIFF:
           ret, bound, stops, route = bestMatch[2:]
+          if len(ret) < len(stops):
+            # find which GTFS stop the operator lacks
+            coStops = [stopList[stop] for stop in route['stops']]
+            skip = min(range(len(ret), -1, -1), key=lambda k: matchStopsByDp(coStops,
+                       [gtfsStops[stop] for stop in stops[:k] + stops[k + 1:]], co)[1])
+            ret = [(i + (i >= skip), j) for i, j in ret]
 
           routeCandidate = route.copy()
           # NLB hardcodes bound "O"; set from GTFS dir (1->O, 2->I).

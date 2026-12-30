@@ -5,6 +5,30 @@ import time
 from haversine import haversine, Unit
 
 
+logger = logging.getLogger(__name__)
+
+# Temporary upstream corrections (#77). Each (stop ID, language) can match
+# only once in the merged dictionary. Retire entries when the feed changes.
+STOP_NAME_ERRATA = {
+    ('37477DA2524EA566', 'en'): (
+        'YEW CHUNG COLLEGE OF EARLY CHIRDHOOD EDUCATION',
+        'YEW CHUNG COLLEGE OF EARLY CHILDHOOD EDUCATION'),
+    ('K52A-U015', 'en'): ('LR Tuen Mun Stop ', 'LR Tuen Mun Stop'),
+    ('K52A-U015', 'zh'): ('輕鐵屯門站 ', '輕鐵屯門站'),
+}
+
+
+def apply_stop_name_errata(stop_list):
+  for (stop_id, lang), (expected, corrected) in STOP_NAME_ERRATA.items():
+    names = stop_list.get(stop_id, {}).get('name', {})
+    if names.get(lang) == expected:
+      names[lang] = corrected
+    else:
+      logger.warning(
+          "Unused stop name correction for %s (%s), check upstream data",
+          stop_id, lang)
+
+
 def get_stop_group(
         route_list,
         stop_list,
@@ -154,6 +178,7 @@ def merge_stop_list():
 
   route_list = db['routeList']
   stop_list = db['stopList']
+  apply_stop_name_errata(stop_list)
   start_time = time.time()
   stop_seq_mapping = {}
 
@@ -275,5 +300,4 @@ def merge_stop_list():
 
 if __name__ == "__main__":
   logging.basicConfig(level=logging.INFO)
-  logger = logging.getLogger(__name__)
   merge_stop_list()

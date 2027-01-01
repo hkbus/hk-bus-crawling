@@ -50299,74 +50299,6 @@
                 ]
             }
         },
-        "18R+1+Central (Hong Kong Observation Wheel)+Heng Fa Chuen": {
-            "bound": {
-                "ctb": "O"
-            },
-            "co": [
-                "ctb"
-            ],
-            "dest": {
-                "en": "Heng Fa Chuen",
-                "zh": "\u674f\u82b1\u90a8"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "Central (Hong Kong Observation Wheel)",
-                "zh": "\u4e2d\u74b0 (\u9999\u6e2f\u6469\u5929\u8f2a)"
-            },
-            "route": "18R",
-            "seq": 39,
-            "serviceType": 1,
-            "stops": {
-                "ctb": [
-                    "001032",
-                    "001030",
-                    "001031",
-                    "003337",
-                    "002422",
-                    "002423",
-                    "001256",
-                    "001257",
-                    "001265",
-                    "002677",
-                    "001267",
-                    "001268",
-                    "001269",
-                    "001270",
-                    "001296",
-                    "001297",
-                    "001298",
-                    "001299",
-                    "001216",
-                    "001217",
-                    "001218",
-                    "001219",
-                    "001220",
-                    "001221",
-                    "001336",
-                    "001337",
-                    "001338",
-                    "001223",
-                    "001224",
-                    "001225",
-                    "001362",
-                    "001369",
-                    "001370",
-                    "001382",
-                    "002790",
-                    "002591",
-                    "001344",
-                    "001309",
-                    "001306"
-                ]
-            }
-        },
         "18X+1+Kennedy Town (Belcher Bay)+Shau Kei Wan": {
             "bound": {
                 "ctb": "I"
@@ -116906,6 +116838,45 @@
                 ]
             }
         },
+        "290E+2+BAUHINA GARDEN+TSUEN WAN WEST STATION": {
+            "bound": {
+                "kmb": "O"
+            },
+            "co": [
+                "kmb"
+            ],
+            "dest": {
+                "en": "TSUEN WAN WEST STATION",
+                "zh": "\u8343\u7063\u897f\u7ad9"
+            },
+            "fares": null,
+            "faresHoliday": null,
+            "freq": null,
+            "gtfsId": null,
+            "jt": null,
+            "nlbId": null,
+            "orig": {
+                "en": "BAUHINA GARDEN",
+                "zh": "\u5bf6\u76c8\u82b1\u5712"
+            },
+            "route": "290E",
+            "seq": 10,
+            "serviceType": "2",
+            "stops": {
+                "kmb": [
+                    "711927A9FAEF1158",
+                    "C9EA7B56F1197D16",
+                    "A1C5849926BE3289",
+                    "D17DA49D5EFC6DD4",
+                    "ABA04608DBB7C351",
+                    "40A8EA2850B0979B",
+                    "B943DBEE65B0B18F",
+                    "5AF593F7A11180E2",
+                    "92A8281D80524F78",
+                    "716D84D1B7EA256E"
+                ]
+            }
+        },
         "290X+1+LOHAS PARK STATION+TSUEN WAN WEST STATION": {
             "bound": {
                 "kmb": "O"
@@ -145652,56 +145623,6 @@
                     "6E9E3D64C5F18B8D",
                     "556068A8E995DBE4",
                     "1CD2EB6ADBA627EE"
-                ]
-            }
-        },
-        "38S+1+Causeway Bay (Central Library)+Chi Fu Fa Yuen": {
-            "bound": {
-                "ctb": "I"
-            },
-            "co": [
-                "ctb"
-            ],
-            "dest": {
-                "en": "Chi Fu Fa Yuen",
-                "zh": "\u7f6e\u5bcc\u82b1\u5712"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "Causeway Bay (Central Library)",
-                "zh": "\u9285\u947c\u7063 (\u4e2d\u592e\u5716\u66f8\u9928)"
-            },
-            "route": "38S",
-            "seq": 21,
-            "serviceType": 1,
-            "stops": {
-                "ctb": [
-                    "001215",
-                    "002439",
-                    "002404",
-                    "002470",
-                    "002348",
-                    "002355",
-                    "002357",
-                    "002358",
-                    "002160",
-                    "002161",
-                    "002162",
-                    "002163",
-                    "002333",
-                    "002334",
-                    "002335",
-                    "002336",
-                    "002338",
-                    "002226",
-                    "002183",
-                    "002184",
-                    "002186"
                 ]
             }
         },
@@ -177391,59 +177312,6 @@
                     "20000169",
                     "20011599",
                     "20011318"
-                ]
-            }
-        },
-        "4S+1+Central (Exchange Square)+Wong Chuk Hang": {
-            "bound": {
-                "ctb": "O"
-            },
-            "co": [
-                "ctb"
-            ],
-            "dest": {
-                "en": "Wong Chuk Hang",
-                "zh": "\u9ec3\u7af9\u5751"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "Central (Exchange Square)",
-                "zh": "\u4e2d\u74b0 (\u4ea4\u6613\u5ee3\u5834)"
-            },
-            "route": "4S",
-            "seq": 24,
-            "serviceType": 1,
-            "stops": {
-                "ctb": [
-                    "001032",
-                    "001034",
-                    "001191",
-                    "001119",
-                    "001116",
-                    "001120",
-                    "002236",
-                    "002237",
-                    "002239",
-                    "002240",
-                    "002188",
-                    "002189",
-                    "002190",
-                    "002333",
-                    "002334",
-                    "002341",
-                    "002342",
-                    "003287",
-                    "002157",
-                    "002158",
-                    "002159",
-                    "002344",
-                    "002224",
-                    "002223"
                 ]
             }
         },
@@ -331622,58 +331490,6 @@
                 ]
             }
         },
-        "967N+1+Causeway Bay (Moreton Terrace)+Tin Shui Wai (Tin Yan Estate)": {
-            "bound": {
-                "ctb": "O"
-            },
-            "co": [
-                "ctb"
-            ],
-            "dest": {
-                "en": "Tin Shui Wai (Tin Yan Estate)",
-                "zh": "\u5929\u6c34\u570d (\u5929\u6069\u90a8)"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "Causeway Bay (Moreton Terrace)",
-                "zh": "\u9285\u947c\u7063 (\u6469\u9813\u53f0)"
-            },
-            "route": "967N",
-            "seq": 23,
-            "serviceType": 1,
-            "stops": {
-                "ctb": [
-                    "002536",
-                    "002554",
-                    "002440",
-                    "002441",
-                    "002443",
-                    "002445",
-                    "002447",
-                    "001140",
-                    "001053",
-                    "001057",
-                    "001193",
-                    "001628",
-                    "001972",
-                    "002620",
-                    "001988",
-                    "002076",
-                    "002650",
-                    "002623",
-                    "002077",
-                    "002669",
-                    "003481",
-                    "002062",
-                    "002666"
-                ]
-            }
-        },
         "967X+1+Causeway Bay (via Tin Shui Wai North)+Tin Shui Wai (Tin Yan Estate)": {
             "bound": {
                 "ctb": "I"
@@ -360199,76 +360015,6 @@
                     "003622",
                     "003623",
                     "003939"
-                ]
-            }
-        },
-        "B13S+1+Central+Huanggang Port": {
-            "bound": {
-                "ctb": "O"
-            },
-            "co": [
-                "ctb"
-            ],
-            "dest": {
-                "en": "Huanggang Port",
-                "zh": "\u7687\u5d17\u53e3\u5cb8"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "Central",
-                "zh": "\u4e2d\u74b0"
-            },
-            "route": "B13S",
-            "seq": 6,
-            "serviceType": 1,
-            "stops": {
-                "ctb": [
-                    "001033",
-                    "001034",
-                    "001036",
-                    "001038",
-                    "001628",
-                    "003939"
-                ]
-            }
-        },
-        "B13S+1+Huanggang Port+Central": {
-            "bound": {
-                "ctb": "I"
-            },
-            "co": [
-                "ctb"
-            ],
-            "dest": {
-                "en": "Central",
-                "zh": "\u4e2d\u74b0"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "Huanggang Port",
-                "zh": "\u7687\u5d17\u53e3\u5cb8"
-            },
-            "route": "B13S",
-            "seq": 6,
-            "serviceType": 1,
-            "stops": {
-                "ctb": [
-                    "003939",
-                    "001973",
-                    "001629",
-                    "001027",
-                    "001029",
-                    "001176"
                 ]
             }
         },
@@ -412226,69 +411972,6 @@
                     "B0AF4A7858AFE703",
                     "F0B6112380784741",
                     "633A3F4B4A5637C2"
-                ]
-            }
-        },
-        "N6X+1+Central (Exchange Square)+Stanley Market": {
-            "bound": {
-                "ctb": "O"
-            },
-            "co": [
-                "ctb"
-            ],
-            "dest": {
-                "en": "Stanley Market",
-                "zh": "\u8d64\u67f1\u5e02\u5834"
-            },
-            "fares": null,
-            "faresHoliday": null,
-            "freq": null,
-            "gtfsId": null,
-            "jt": null,
-            "nlbId": null,
-            "orig": {
-                "en": "Central (Exchange Square)",
-                "zh": "\u4e2d\u74b0 (\u4ea4\u6613\u5ee3\u5834)"
-            },
-            "route": "N6X",
-            "seq": 34,
-            "serviceType": 1,
-            "stops": {
-                "ctb": [
-                    "001032",
-                    "001031",
-                    "001136",
-                    "002479",
-                    "002480",
-                    "002481",
-                    "002482",
-                    "002484",
-                    "002350",
-                    "002351",
-                    "002201",
-                    "002199",
-                    "002200",
-                    "002247",
-                    "002252",
-                    "002248",
-                    "002256",
-                    "002267",
-                    "002191",
-                    "002193",
-                    "002195",
-                    "002376",
-                    "002374",
-                    "002176",
-                    "002179",
-                    "002181",
-                    "002386",
-                    "002378",
-                    "002281",
-                    "002303",
-                    "002304",
-                    "002305",
-                    "002302",
-                    "002277"
                 ]
             }
         },
@@ -604096,12 +603779,24 @@
                 "20011592"
             ],
             [
+                "kmb",
+                "C37816866237EFFA"
+            ],
+            [
+                "ctb",
+                "002466"
+            ],
+            [
                 "gmb",
-                "20012606"
+                "20000048"
+            ],
+            [
+                "ctb",
+                "002467"
             ],
             [
                 "kmb",
-                "C37816866237EFFA"
+                "86B81946F9FA57FB"
             ]
         ],
         "002474": [
@@ -604162,6 +603857,16 @@
             [
                 "kmb",
                 "5BDD937FB8FA0D9E"
+            ]
+        ],
+        "002484": [
+            [
+                "gmb",
+                "20000310"
+            ],
+            [
+                "kmb",
+                "EAAE29D7F756462B"
             ]
         ],
         "002485": [
@@ -635370,6 +635075,10 @@
         ],
         "20000310": [
             [
+                "ctb",
+                "002484"
+            ],
+            [
                 "kmb",
                 "EAAE29D7F756462B"
             ]
@@ -656977,10 +656686,6 @@
             ]
         ],
         "20012606": [
-            [
-                "ctb",
-                "002470"
-            ],
             [
                 "ctb",
                 "002558"
@@ -769562,6 +769267,10 @@
             [
                 "gmb",
                 "20000310"
+            ],
+            [
+                "ctb",
+                "002484"
             ]
         ],
         "EABEA7DC579C5F3E": [
